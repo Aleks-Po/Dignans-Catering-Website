@@ -531,6 +531,7 @@ header {
 }
 .catering_card_section-home .catering_card_item > img {
 	border-radius: 24px 24px 0 0;
+	height: 213px;
 }
 .catering_card_section-home .catering_card_info {
 	padding: 24px;
@@ -593,6 +594,7 @@ header {
 	display: flex;
 	flex-direction: column;
 	gap: 14px;
+	margin: 0 0 48px;
 }
 .month_special_section-home .subtitle_block {
 	display: flex;
@@ -620,4 +622,183 @@ header {
 .month_special_section-home .month_special_title h1 > span {
 	font-family: "Fraunces-Italic";
 	color: var(--secondaryAccentColour);
+}
+.month_special_section-home .month_special_cards_block {
+	display: flex;
+	gap: 32px;
+	justify-content: space-between;
+}
+.month_special_section-home .month_offer {
+	border-radius: 24px;
+	display: flex;
+	background: var(--secondaryColour);
+}
+.month_special_section-home .month_offer > img {
+	border-radius: 24px 0 0 24px;
+	display: block;
+}
+.month_special_section-home .month_offer_details {
+	padding: 32px;
+}
+.month_special_section-home .month_offer_details > span {
+	color: var(--accentColour);
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	margin: 0 0 8px;
+	letter-spacing: 1px;
+	font-family: "DMSans";
+	display: block;
+}
+.month_special_section-home .month_offer_details h2 {
+	font-family: "Fraunces";
+	font-size: 30px;
+	color: var(--primaryColour);
+	font-weight: 600;
+	margin: 0 0 12px;
+}
+.month_special_section-home .month_offer_details :nth-child(3)  {
+	font-family: "DMSans";
+	color: var(--generalFontColour);
+	font-size: 14px;
+	line-height: 1.5;
+	margin: 0 0 20px;
+}
+.month_special_section-home .month_offer_details :nth-child(4) {
+	color: var(--primaryColour);
+	font-size: 36px;
+	font-family: "Fraunces";
+	font-weight: 600;
+	margin: 0 0 24px;
+}
+.month_special_section-home .month_offer_details :nth-child(4) > .month_offer_old_price {
+	font-family: "DMSans";
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 40%, transparent);
+	font-size: 16px;
+	font-weight: 600;
+}
+.month_special_section-home .month_offer_details p:nth-of-type(2) span {
+	font-family: "DMSans";
+	font-size: 14px;
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 50%, transparent);
+	font-weight: 500;
+}
+.month_special_section-home .month_offer_details a {
+	padding: 12px 24px;
+	background: var(--primaryColour);
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--secondaryColour);
+	font-family: "DMSans";
+	font-size: 14px;
+	font-weight: 600;
+	border-radius: 99px;
+}
+.month_special_section-home .discount_block {
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
+	justify-content: space-between;
+}
+.month_special_section-home .discount_icon_block {
+	background: var(--secondaryAccentColour);
+	border-radius: 16px;
+	padding: 16px;
+	height: fit-content;
+	width: fit-content;
+}
+.month_special_section-home .month_offer_reapt_icon {
+	background: var(--accentColour);
+}
+.month_special_section-home .discount_icon_block img {
+	display: block;
+}
+.month_special_section-home .discount_item {
+	border: 1px solid color-mix(in srgb, var(--additionalColour) 10%, transparent);
+	background: color-mix(in srgb, var(--additionalColour) 5%, transparent);
+	padding: 28px;
+	border-radius: 24px;
+	display: flex;
+	gap: 20px;
+}
+.month_special_section-home .discount_item_details h3 {
+	font-family: "Fraunces";
+	font-size: 20px;
+	color: var(--secondaryColour);
+	font-weight: 400;
+	margin: 0 0 10px;
+}
+.month_special_section-home .discount_item_details p {
+	font-family: "DMSans";
+	color: color-mix(in srgb, var(--additionalColour) 70%, transparent);
+	font-size: 14px;
+	line-height: 1.5;
+	margin: 0 0 10px;
+}
+.month_special_section-home .discount_item_details span {
+	font-family: "DMSans";
+	color: var(--secondaryAccentColour);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+.menus_section-home .menus_content {
+	padding: 95px 0;
+}
+.menus_section-home .menus_title_block {
+	display: flex;
+	justify-content: space-between;
+	margin: 0 0 48px;
+}
+.menus_section-home .menus_title > span {
+	font-family: "DMSans";
+	font-size: 14px;
+	color: var(--accentColour);
+	text-transform: uppercase;
+	font-weight: 500;
+	letter-spacing: 2.25px;
+	line-height: 1.5;
+	margin: 0 0 12px;
+	display: block;
+}
+.menus_section-home .menus_title > h1 {
+	font-family: "Fraunces";
+	font-size: 48px;
+	/* width: 50%; */
+	margin: 0 0 16px;
+	color: var(--primaryColour);
+	font-weight: 600;
+}
+.menus_section-home .menus_title > p {
+	font-family: "DMSans";
+	margin: 0;
+	color: var(--generalFontColour);
+}
+.menus_section-home .print_menus_button {
+	align-self: flex-end;
+}
+.menus_section-home .print_menus_button button {
+	outline-style: none;
+	background: none;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 20%, transparent);
+	border-radius: 99px;
+	padding: 12px 24px;
+	color: var(--primaryColour);
+	font-family: "DMSans";
+	font-size: 14px;
+	font-weight: 600;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
 }
