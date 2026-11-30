@@ -704,9 +704,11 @@ header {
 .month_special_section-home .discount_icon_block {
 	background: var(--secondaryAccentColour);
 	border-radius: 16px;
-	padding: 16px;
-	height: fit-content;
-	width: fit-content;
+	min-width: 56px;
+	height: 56px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 .month_special_section-home .month_offer_reapt_icon {
 	background: var(--accentColour);
