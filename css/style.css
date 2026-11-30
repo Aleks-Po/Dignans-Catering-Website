@@ -802,3 +802,81 @@ header {
 	gap: 8px;
 	cursor: pointer;
 }
+.menus_section-home .menus_block {
+	display: flex;
+	gap: 32px;
+	justify-content: space-between;
+}
+.menus_section-home .menus_category {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+.menus_section-home .category_btn {
+	outline-style: none;
+	padding: 16px;
+	background: var(--additionalColour);
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
+	border-radius: 16px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 32px;
+	cursor: pointer;
+}
+.menus_section-home .category_btn:hover {
+	background: var(--primaryColour);
+}
+.menus_section-home .category_btn:hover .menu_category_icon {
+	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
+}
+.menus_section-home .category_btn:hover .button_title h4 {
+	color: var(--secondaryColour);
+}
+.menus_section-home .category_btn:hover .button_title p {
+	color: #b9beb3;
+}
+.menus_section-home .category_btn .menu_category_icon {
+	background: #EAF0EB;
+	width: 44px;
+	height: 44px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.menus_section-home .category_btn .menu_category_icon img {
+	display: block;
+}
+.menus_section-home .category_btn.active {
+	background: var(--primaryColour);
+}
+.menus_section-home .category_btn.active .menu_category_icon {
+	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
+}
+.menus_section-home .category_btn .button_details {
+	display: flex;
+	gap: 16px;
+	text-align: left;
+	align-items: center;
+}
+.menus_section-home .category_btn .button_title h4 {
+	font-family: "DMSans";
+	font-weight: 600;
+	margin: 0 0 6px;
+	font-size: 16px;
+	color: var(--primaryColour);
+}
+.menus_section-home .category_btn .button_title p {
+	font-family: "DMSans";
+	margin: 0;
+	color: #63786b;
+	font-size: 14px;
+}
+.menus_section-home .category_btn.active .button_title h4 {
+	color: var(--secondaryColour);
+}
+.menus_section-home .category_btn.active .button_title p {
+	color: #b9beb3;
+}
+
