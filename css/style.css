@@ -806,13 +806,14 @@ header {
 }
 .menus_section-home .menus_block {
 	display: flex;
-	gap: 32px;
+	gap: 40px;
 	justify-content: space-between;
 }
 .menus_section-home .menus_category {
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
+	flex: 1;
 }
 .menus_section-home .category_btn {
 	outline-style: none;
@@ -881,4 +882,106 @@ header {
 .menus_section-home .category_btn.active .button_title p {
 	color: #b9beb3;
 }
-
+.menus_section-home .menu_container {
+	padding: 40px;
+	background: var(--additionalColour);
+	border-radius: 24px;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
+	flex: 2;
+}
+.menus_section-home .menus_block .lunches,
+.menus_section-home .menus_block .breakfasts {
+	display: none;
+}
+.menus_section-home .menu_container .tile_block {
+	padding: 0 0 24px;
+	border-bottom: 2px dotted color-mix(in srgb, var(--primaryColour) 20%, transparent);
+	display: flex;
+	justify-content: space-between;
+}
+.menus_section-home .menu_container .details span {
+	color: var(--accentColour);
+	font-family: "DMSans";
+	font-size: 12px;
+	text-transform: uppercase;
+	font-weight: 600;
+	letter-spacing: 2.4px;
+	line-height: 1.5;
+	display: block;
+	margin: 0 0 6px;
+}
+.menus_section-home .menu_container .details h1 {
+	font-family: "Fraunces";
+	font-size: 30px;
+	font-weight: 600;
+	margin: 0 0 8px;
+	color: var(--primaryColour);
+}
+.menus_section-home .menu_container .details p {
+	font-family: "DMSans";
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 55%, transparent);
+	font-size: 14px;
+	margin: 0;
+}
+.menus_section-home .menu_container .print_button {
+	outline-style: none;
+	border-style: none;
+	background: var(--primaryColour);
+	width: 44px;
+	height: 44px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 99px;
+	align-self: flex-start;
+	cursor: pointer;
+}
+.menus_section-home .menu_container .dish_box {
+	padding: 20px 0;
+	border-bottom: 1px solid color-mix(in srgb, var(--primaryColour) 20%, transparent);
+	display: flex;
+	justify-content: space-between;
+}
+.menus_section-home .menu_container .dish_box:nth-last-of-type(2) {
+	border: none;
+	margin: 0 0 24px;
+}
+.menus_section-home .menu_container .dish_details h3 {
+	color: var(--primaryColour);
+	font-family: "DMSans";
+	font-size: 16px;
+	font-weight: 600;
+	margin: 0 0 6px;
+}
+.menus_section-home .menu_container .dish_details p {
+	font-family: "DMSans";
+	margin: 0;
+	font-size: 14px;
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 60%, transparent);
+	line-height: 1.5;
+}
+.menus_section-home .menu_container .dish_box .dish_price p {
+	font-family: "Fraunces";
+	color: var(--primaryColour);
+	font-size: 18px;
+	font-weight: 600;
+	margin: 0;
+}
+.menus_section-home .menu_container .menu_note {
+	background: var(--secondaryColour);
+	padding: 16px;
+	border-radius: 16px;
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+.menus_section-home .menu_container .menu_note img {
+	display: block;
+}
+.menus_section-home .menu_container .menu_note p {
+	margin: 0;
+	font-family: "DMSans";
+	font-size: 14px;
+	color: var(--generalFontColour);
+	line-height: 1.5;
+}
