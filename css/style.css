@@ -808,12 +808,14 @@ header {
 	display: flex;
 	gap: 40px;
 	justify-content: space-between;
+	flex-wrap: wrap;
 }
 .menus_section-home .menus_category {
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
-	flex: 1;
+	flex-basis: 400px;
+	flex-grow: 1;
 }
 .menus_section-home .category_btn {
 	outline-style: none;
@@ -887,7 +889,8 @@ header {
 	background: var(--additionalColour);
 	border-radius: 24px;
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
-	flex: 2;
+	flex-basis: 700px;
+	flex-grow: 1;
 }
 .menus_section-home .menus_block .lunches,
 .menus_section-home .menus_block .breakfasts {
