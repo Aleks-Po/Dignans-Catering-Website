@@ -189,6 +189,10 @@ header {
 	height: 80px;
 	display: flex;
 	align-items: center;
+	background: color-mix(in srgb, var(--secondaryColour) 95%, transparent);
+	position: sticky;
+	top: 0;
+	z-index: 10;
 }
 .header_content {
 	display: flex;
@@ -829,16 +833,24 @@ header {
 	gap: 32px;
 	cursor: pointer;
 }
-.menus_section-home .category_btn:hover {
+.menus_section-home .category_btn:hover,
+.menus_section-home .category_btn:active,
+.menus_section-home .category_btn:focus {
 	background: var(--primaryColour);
 }
-.menus_section-home .category_btn:hover .menu_category_icon {
+.menus_section-home .category_btn:hover .menu_category_icon,
+.menus_section-home .category_btn:active .menu_category_icon,
+.menus_section-home .category_btn:focus .menu_category_icon {
 	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
 }
-.menus_section-home .category_btn:hover .button_title h4 {
+.menus_section-home .category_btn:hover .button_title h4,
+.menus_section-home .category_btn:active .button_title h4,
+.menus_section-home .category_btn:focus .button_title h4 {
 	color: var(--secondaryColour);
 }
-.menus_section-home .category_btn:hover .button_title p {
+.menus_section-home .category_btn:hover .button_title p,
+.menus_section-home .category_btn:active .button_title p,
+.menus_section-home .category_btn:focus .button_title p {
 	color: #b9beb3;
 }
 .menus_section-home .category_btn .menu_category_icon {
@@ -852,6 +864,41 @@ header {
 }
 .menus_section-home .category_btn .menu_category_icon img {
 	display: block;
+}
+.menus_section-home .category_btn:hover #officeLunchIcon,
+.menus_section-home .category_btn:active #officeLunchIcon,
+.menus_section-home .category_btn:focus #officeLunchIcon {
+	content: url(../assets/images/menus_section-home/office_lunch_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover #breakfastIcon,
+.menus_section-home .category_btn:active #breakfastIcon,
+.menus_section-home .category_btn:focus #breakfastIcon {
+	content: url(../assets/images/menus_section-home/breakfast_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover #hotForkIcon,
+.menus_section-home .category_btn:active #hotForkIcon,
+.menus_section-home .category_btn:focus #hotForkIcon {
+	content: url(../assets/images/menus_section-home/hot_fork_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover #canapesIcon,
+.menus_section-home .category_btn:active #canapesIcon,
+.menus_section-home .category_btn:focus #canapesIcon {
+	content: url(../assets/images/menus_section-home/canapes_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover #barbecueIcon,
+.menus_section-home .category_btn:active #barbecueIcon,
+.menus_section-home .category_btn:focus #barbecueIcon {
+	content: url(../assets/images/menus_section-home/barbecue_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover #celebrationIcon,
+.menus_section-home .category_btn:active #celebrationIcon,
+.menus_section-home .category_btn:focus #celebrationIcon {
+	content: url(../assets/images/menus_section-home/celebration_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn:hover .arrowIcon,
+.menus_section-home .category_btn:active .arrowIcon,
+.menus_section-home .category_btn:focus .arrowIcon {
+	content: url(../assets/images/menus_section-home/arrow_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn.active {
 	background: var(--primaryColour);
@@ -892,8 +939,12 @@ header {
 	flex-basis: 700px;
 	flex-grow: 1;
 }
-.menus_section-home .menus_block .lunches,
-.menus_section-home .menus_block .breakfasts {
+
+.menus_section-home .menus_block .breakfasts,
+.menus_section-home .menus_block .buffut,
+.menus_section-home .menus_block .canapes,
+.menus_section-home .menus_block .barbecue,
+.menus_section-home .menus_block .celebration {
 	display: none;
 }
 .menus_section-home .menu_container .tile_block {
@@ -988,3 +1039,116 @@ header {
 	color: var(--generalFontColour);
 	line-height: 1.5;
 }
+
+
+
+
+
+
+
+
+
+
+.reviews_section-home {
+	background: var(--additionalColour);
+}
+.reviews_section-home .reviews_content {
+	padding: 95px 0;
+}
+.reviews_section-home .reviews_title_block {
+	text-align: center;
+	margin: 0 0 56px;
+}
+.reviews_section-home .reviews_title_block span {
+	text-transform: uppercase;
+	color: var(--accentColour);
+	font-size: 14px;
+	font-weight: 600;
+	letter-spacing: 2.52px;
+	font-family: "DMSans";
+	display: block;
+	margin: 0 0 16px;
+}
+.reviews_section-home .reviews_title_block h1 {
+	margin: 0 auto;
+	font-family: "Fraunces";
+	font-size: 48px;
+	font-weight: 600;
+	color: var(--primaryColour);
+	width: 55%;
+}
+.reviews_section-home .reviews_wrap {
+	display: flex;
+	gap: 32px;
+	justify-content: space-between;
+}
+.reviews_section-home .review_box {
+	background: var(--secondaryColour);
+	border-radius: 24px;
+	padding: 32px;
+	flex: 1;
+}
+.reviews_section-home .review_box.highlighted_review_box {
+	background: var(--primaryColour);
+}
+.reviews_section-home .review_box p {
+	font-size: 18px;
+	font-family: "Fraunces";
+	color: var(--primaryColour);
+	line-height: 1.5;
+	margin: 20px 0 56px;
+}
+.reviews_section-home .review_box.highlighted_review_box p {
+	color: var(--secondaryColour);
+}
+.reviews_section-home .review_user_detals {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+.reviews_section-home .review_user_detals img {
+	display: block;
+	border-radius: 50%;
+	width: 48px;
+	height: 48px;
+}
+.reviews_section-home .review_user_data p {
+	margin: 0;
+	color: var(--primaryColour);
+	font-weight: 600;
+	font-family: "DMSans";
+}
+.reviews_section-home .review_user_data span {
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 60%, transparent);
+	font-size: 14px;
+	font-family: "DMSans";
+}
+.reviews_section-home .review_box.highlighted_review_box .review_user_data span {
+	color: color-mix(in srgb, var(--secondaryColour) 60%, transparent);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
