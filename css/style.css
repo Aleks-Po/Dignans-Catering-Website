@@ -1259,6 +1259,12 @@ footer {
 .footer_details_block {
 	padding: 56px 0;
 	border-bottom: 1px solid color-mix(in srgb, var(--additionalColour) 10%, transparent);
+	display: flex;
+	justify-content: space-between;
+	margin: 0 0 32px;
+}
+.footer_content .short_website_slogan_block {
+	width: 25%;
 }
 .footer_content .short_website_slogan_title {
 	text-decoration: none;
@@ -1297,4 +1303,43 @@ footer {
 	display: flex;
 	align-items: center;
 	justify-content: center;
+}
+.footer_content .useful_links_box {
+	font-family: "DMSans";
+}
+.footer_content .useful_links_box h4 {
+	text-transform: uppercase;
+	font-size: 14px;
+	font-weight: 500;
+	letter-spacing: 1px;
+	color: var(--secondaryAccentColour);
+	margin: 0 0 20px;
+}
+.footer_content .useful_links_box ul {
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.footer_content .useful_links_box li {
+	list-style: none;
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+.footer_content .useful_links_box li img {
+	height: 100%;
+}
+.footer_content .useful_links_box a,
+.footer_content .useful_links_box li p {
+	color: color-mix(in srgb, var(--secondaryColour) 65%, transparent);
+	font-size: 14px;
+	margin: 0;
+}
+.footer_content .copywriting_section p {
+	color: color-mix(in srgb, var(--secondaryColour) 45%, transparent);
+	margin: 0;
+	font-size: 12px;
+	font-family: "DMSans";
 }
