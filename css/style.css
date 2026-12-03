@@ -1343,3 +1343,100 @@ footer {
 	font-size: 12px;
 	font-family: "DMSans";
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 576px) {
+	.top_bar,
+	.header_content,
+	main,
+	footer {
+		display: none;
+	}
+
+	.container {
+		width: 100%;
+		padding: 0 16px;
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+	.mobile_header_content {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	.mobile_header_content .website_logo img {
+		width: 36px;
+		height: 36px;
+		display: block;
+	}
+	.mobile_header_content .website_name h2 {
+		font-size: 20px;
+	}
+	.mobile_header_content .website_name p {
+		letter-spacing: 1.8px;
+		font-size: 9px;
+	}
+	.mobile_header_content .order_by_email {
+		background: var(--accentColour);
+		color: var(--additionalColour);
+		display: flex;
+		align-items: center;
+		gap: 6px;
+		padding: 10px 14px;
+		border-radius: 90px;
+		font-family: "DMSans";
+		font-weight: 500;
+	}
+	.mobile_header_content .order_burger_buttons {
+		display: flex;
+		gap: 8px;
+	}
+	.mobile_header_content .order_burger_buttons button {
+		background: var(--additionalColour);
+		border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
+		border-radius: 50%;
+		width: 40px;
+		height: 40px;
+		padding: 0;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+	} 
+
+
+
+
+
+
+
+
+}
