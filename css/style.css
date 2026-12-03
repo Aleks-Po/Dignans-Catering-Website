@@ -1136,6 +1136,57 @@ header {
 
 
 
+.delivery_location_section-home {
+	background: var(--secondaryColour);
+	padding: 95px 0;
+}
+.delivery_location_section-home .delivery_location_block {
+	background: var(--accentColour);
+	border-radius: 40px;
+	padding: 56px;
+	display: flex;
+	justify-content: space-between;
+	margin: 0 32px;
+}
+.delivery_location_section-home .delivery_location_title {
+	width: 40%;
+}
+.delivery_location_section-home .delivery_location_title img {
+	display: block;
+	margin: 0 0 16px;
+}
+.delivery_location_section-home .delivery_location_title h1 {
+	font-family: "Fraunces";
+	font-size: 36px;
+	color: var(--additionalColour);
+	margin: 0 0 16px;
+	font-weight: 500;
+}
+.delivery_location_section-home .delivery_location_title p {
+	margin: 0;
+	color: color-mix(in srgb, var(--additionalColour) 80%, transparent);
+	font-family: "DMSans";
+	line-height: 1.5;
+	width: 90%;
+}
+.delivery_location_section-home .delivery_location_districts_block {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-self: flex-start;
+	width: 50%;
+}
+.delivery_location_section-home .delivery_location_districts_block p {
+	padding: 8px 16px;
+	margin: 0;
+	font-family: "DMSans";
+	font-size: 14px;
+	color: var(--additionalColour);
+	background: color-mix(in srgb, var(--additionalColour) 15%, transparent);
+	border: 1px solid color-mix(in srgb, var(--additionalColour) 20%, transparent);
+	border-radius: 99px;
+	height: fit-content;
+}
 
 
 
@@ -1146,9 +1197,104 @@ header {
 
 
 
-
-
-
-
-
-
+footer {
+	background: #173022;
+	padding: 80px 0 40px;
+}
+.footer_content .footer_title_block {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 0 56px;
+	border-bottom: 1px solid color-mix(in srgb, var(--additionalColour) 10%, transparent);
+}
+.footer_content .footer_title h1 {
+	font-size: 30px;
+	font-weight: 500;
+	color: var(--secondaryColour);
+	font-family: "Fraunces";
+	margin: 0 0 8px;
+}
+.footer_content .footer_title p {
+	font-family: "DMSans";
+	color: color-mix(in srgb, var(--secondaryColour) 65%, transparent);
+	line-height: 1.5;
+	margin: 0;
+}
+.footer_content .newsletter_subscription {
+	width: 30%;
+}
+.footer_content .input_wrap {
+	background: color-mix(in srgb, var(--additionalColour) 5%, transparent);
+	padding: 6px;
+	border: 1px solid color-mix(in srgb, var(--additionalColour) 10%, transparent);
+	border-radius: 99px;
+	display: flex;
+	gap: 8px;
+	justify-content: space-between;
+}
+.footer_content .input_wrap input {
+	border: none;
+	background: transparent;
+	padding: 13px 16px;
+	color: var(--secondaryColour);
+	font-size: 14px;
+	width: 100%;
+}
+.footer_content .input_wrap input::placeholder {
+	color: color-mix(in srgb, var(--secondaryColour) 40%, transparent);
+}
+.footer_content .input_wrap button {
+	border-style: none;
+	outline-style: none;
+	background: var(--secondaryAccentColour);
+	border-radius: 99px;
+	padding: 12px 24px;
+	color: var(--primaryColour);
+	font-size: 14px;
+	font-weight: 600;
+	font-family: "DMSans";
+	cursor: pointer;
+}
+.footer_details_block {
+	padding: 56px 0;
+	border-bottom: 1px solid color-mix(in srgb, var(--additionalColour) 10%, transparent);
+}
+.footer_content .short_website_slogan_title {
+	text-decoration: none;
+	display: inline-flex;
+	gap: 12px;
+	align-items: center;
+	margin: 0 0 20px;
+}
+.footer_content .short_website_slogan_title img {
+	width: 44px;
+	height: 44px;
+	display: block;
+}
+.footer_content .short_website_slogan_title h2 {
+	font-family: "Fraunces";
+	font-size: 24px;
+	color: var(--secondaryColour);
+	margin: 0;
+	font-weight: 400
+}
+.footer_content .short_website_slogan_block p {
+	color: color-mix(in srgb, var(--secondaryColour) 60%, transparent);
+	font-family: "DMSans";
+	font-size: 14px;
+	margin: 0 0 20px;
+}
+.footer_content .social_links_block {
+	display: flex;
+	gap: 12px;
+}
+.footer_content .social_links_block .social_link_content {
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
+	width: 40px;
+	height: 40px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
