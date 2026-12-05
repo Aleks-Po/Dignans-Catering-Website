@@ -71,7 +71,6 @@ body {
 }
 
 .container {
-	width: 1280px;
 	margin: 0 auto;
 }
 
@@ -211,6 +210,9 @@ header {
 	align-items: center;
 	justify-content: space-between;
 }
+.mobile_header_content {
+	display: none;
+}
 .website_logo_container {
 	display: flex;
 	gap: 12px;
@@ -336,7 +338,7 @@ header {
 	font-family: "DMSans";
 	line-height: 1.5;
 	margin: 0 0 13px;
-	width: 95%;
+	width: 85%;
 }
 .hero_section-home .hero_content .hero_details .button_group {
 	display: flex;
@@ -544,49 +546,56 @@ header {
 	border-radius: 24px;
 	display: flex;
 	flex-direction: column;
+	justify-content: space-between;
+	gap: 20px;
+	flex: 1;
 }
-.catering_card_section-home .catering_card_item > img {
+.catering_card_section-home .catering_card_info > img {
 	border-radius: 24px 24px 0 0;
 	height: 213px;
+	width: 100%;
+	display: block;
 }
-.catering_card_section-home .catering_card_info {
-	padding: 24px;
+.catering_card_section-home .catering_card_info_wrap {
+	padding: 24px 24px 0;
+	margin: 0 0 20px;
 }
-.catering_card_section-home .catering_card_info h3 {
+.catering_card_section-home .catering_card_info_wrap h3 {
 	font-size: 20px;
 	margin: 0 0 8px;
 	color: var(--primaryColour);
 	font-family: "Fraunces";
 	font-weight: 600;
 }
-.catering_card_section-home .catering_card_info > p {
-	margin: 0 0 20px;
+.catering_card_section-home .catering_card_info_wrap > p {
+	margin: 0;
 	color: var(--generalFontColour);
 	font-size: 14px;
 	line-height: 1.5;
 	font-family: "DMSans";
 }
-.catering_card_section-home .catering_card_item .catering_card_details {
+.catering_card_section-home .catering_card_item .catering_card_additional_details {
 	display: flex;
 	justify-content: space-between;
 	font-family: "DMSans";
+	padding: 0 24px 24px;
 }
-.catering_card_section-home .catering_card_item .catering_card_details > p {
+.catering_card_section-home .catering_card_item .catering_card_additional_details > p {
 	color: color-mix(in srgb, var(--brighterGeneralFontColour) 50%, transparent);
 	font-size: 14px;
 	margin: 0;
 }
-.catering_card_section-home .catering_card_item .catering_card_details > p > b {
+.catering_card_section-home .catering_card_item .catering_card_additional_details > p > b {
 	color: var(--primaryColour);
 	font-weight: 800;
 }
-.catering_card_section-home .catering_card_item .catering_card_details > div {
+.catering_card_section-home .catering_card_item .catering_card_additional_details > div {
 	display: flex;
 	align-items: center;
 	gap: 6px;
 	cursor: pointer;
 }
-.catering_card_section-home .catering_card_item .catering_card_details > div > p {
+.catering_card_section-home .catering_card_item .catering_card_additional_details > div > p {
 	margin: 0;
 	color: var(--accentColour);
 	font-size: 14px;
@@ -1099,6 +1108,10 @@ header {
 	border-radius: 24px;
 	padding: 32px;
 	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 56px;
 }
 .reviews_section-home .review_box.highlighted_review_box {
 	background: var(--primaryColour);
@@ -1108,7 +1121,7 @@ header {
 	font-family: "Fraunces";
 	color: var(--primaryColour);
 	line-height: 1.5;
-	margin: 20px 0 56px;
+	margin: 20px 0 0;
 }
 .reviews_section-home .review_box.highlighted_review_box p {
 	color: var(--secondaryColour);
@@ -1375,6 +1388,36 @@ footer {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 @media (max-width: 576px) {
 	.top_bar,
 	.header_content,
@@ -1426,6 +1469,7 @@ footer {
 		border-radius: 90px;
 		font-family: "DMSans";
 		font-weight: 500;
+		font-size: 14px
 	}
 	.mobile_header_content .order_burger_buttons {
 		display: flex;
@@ -1499,3 +1543,146 @@ footer {
 
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+	main,
+	footer {
+		display: none;
+	}
+	.container {
+		width: 960px;
+	}
+
+}
+@media screen and (min-width: 1280px) and (max-width: 1536px) {
+	main,
+	footer {
+		display: none;
+	}
+	.container {
+		width: 1200px;
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+@media screen and (min-width: 1536px) {
+	.container {
+		width: 1440px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
