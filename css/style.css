@@ -1504,7 +1504,6 @@ footer {
 
 
 @media screen and (max-width: 1280px) {
-	.month_special_section-home,
 	.menus_section-home,
 	.reviews_section-home,
 	.delivery_location_section-home,
@@ -1573,6 +1572,23 @@ footer {
 	}
 	.strip_section-home .strip_content .strip_item {
 		margin: 0 0 0 25%;
+	}
+	.catering_card_section-home .catering_card_content h1,
+	.month_special_section-home .month_special_title h1 {
+		font-size: 40px;
+		width: 100%;
+	}
+	.catering_card_section-home .catering_card_block {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		justify-self: center;
+		gap: 40px;
+	}
+	.catering_card_section-home .catering_card_item {
+		width: 400px;
+	}
+	.month_special_section-home .month_offer > img {
+		width: 50%;
 	}
 
 }
