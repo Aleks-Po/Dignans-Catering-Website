@@ -1813,7 +1813,8 @@ footer {
 		display: flex;
 		flex-direction: column;
 		justify-content: space-between;
-		height: 100%;
+		height: stretch;
+		padding: 80px 30px 40px;
 	}
 	.mobile_header_content .mobile_navigation {
 		width: 400px;
@@ -1823,7 +1824,7 @@ footer {
 		right: 0;
 		bottom: 0;
 		/* padding: 8px; */
-		padding: 80px 30px 40px;
+		
 		border-radius: 16px 0 0 16px;
 		z-index: 20;
 		border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
