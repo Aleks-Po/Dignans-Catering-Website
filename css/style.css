@@ -769,19 +769,30 @@ header {
 	display: flex;
 	gap: 20px;
 }
+.month_special_section-home .discount_item_details {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+	justify-content: space-between;
+}
+.month_special_section-home .discount_item_details_wrap {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
 .month_special_section-home .discount_item_details h3 {
 	font-family: "Fraunces";
 	font-size: 20px;
 	color: var(--secondaryColour);
 	font-weight: 400;
-	margin: 0 0 10px;
+	margin: 0;
 }
 .month_special_section-home .discount_item_details p {
 	font-family: "DMSans";
 	color: color-mix(in srgb, var(--additionalColour) 70%, transparent);
 	font-size: 14px;
 	line-height: 1.5;
-	margin: 0 0 10px;
+	margin: 0;
 }
 .month_special_section-home .discount_item_details span {
 	font-family: "DMSans";
@@ -1730,10 +1741,6 @@ footer {
 
 @media screen and (max-width: 1024px) {
 	.header_content,
-	.strip_section-home,
-	.catering_card_section-home,
-	.month_special_section-home,
-	.menus_section-home,
 	.reviews_section-home,
 	.delivery_location_section-home,
 	footer {
@@ -1879,11 +1886,9 @@ footer {
 		font-size: 15px;
 		font-weight: 500;
 	}
-	
 	.mobile_header_content .mobile_navigation ul:last-child li {
 		border-top: 1px solid color-mix(in srgb, var(--primaryColour) 30%, transparent);
 	}
-	
 	.mobile_header_content .mobile_navigation ul:last-child a {
 		display: flex;
 		align-items: center;
@@ -1903,6 +1908,107 @@ footer {
 		content: url(../assets/images/header_content/mobile_user_2_icon.svg);
 	}
 /* MOBILE NAVIGATION - FINISH */
+
+
+
+
+
+
+
+
+
+
+	.hero_section-home .hero_content {
+		padding: 40px 0 80px;
+		flex-direction: column-reverse;
+		gap: 40px;
+	}
+	.hero_section-home .hero_content .hero_image {
+		height: 300px;
+		flex: auto;
+		border-radius: 20px;
+	}
+	.hero_section-home .hero_content .hero_image .promotional_block1 {
+		width: auto;
+		margin: 20px 20px 0 0;
+		box-shadow: 0 0 15px 2px rgba(255, 255, 255, 0.5);
+	}
+	.hero_section-home .hero_content .hero_image .promotional_block1 h2 {
+		font-size: 24px;
+	}
+	.hero_section-home .hero_content .hero_image .promotional_block2 {
+		margin: 0 0 20px 20px;
+		width: auto;
+		box-shadow: 0 0 15px 2px rgba(0, 0, 0, 0.3);
+	}
+	.hero_section-home .hero_content .hero_image .promotional_block2 .promotional_details p {
+		font-size: 14px;
+	}
+	.hero_section-home .hero_content .hero_details h1 {
+		font-size: 44px;
+	}
+	.hero_section-home .hero_content .hero_details > p {
+		margin: 0;
+	}
+	.hero_section-home .hero_content .hero_details .button_group {
+		padding: 0;
+	}
+	.hero_section-home .hero_content .hero_details .button_group a {
+		padding: 14px 18px;
+		font-weight: 500;
+	}
+	.strip_section-home .strip_content {
+		justify-items: center;
+	}
+	.strip_section-home .strip_content .strip_item {
+		margin: 0;
+	}
+	.catering_card_section-home .catering_card_content,
+	.month_special_section-home,
+	.menus_section-home .menus_content {
+		padding: 80px 0;
+	}
+	.catering_card_section-home .catering_card_item {
+		width: 100%;
+		box-shadow: 0 0px 10px 0px rgba(0, 0, 0, 0.1);
+	}
+	.catering_card_section-home .catering_card_content h1,
+	.month_special_section-home .month_special_title h1,
+	.menus_section-home .menus_title > h1,
+	.reviews_section-home .reviews_title_block h1 {
+		font-size: 38px;
+	}
+	.month_special_section-home .discount_icon_block {
+		min-width: 46px;
+		height: 46px;
+	}
+	.menus_section-home .menus_title_block {
+		flex-direction: column;
+		gap: 32px;
+	}
+	.menus_section-home .print_menus_button {
+		align-self: auto;
+		
+	}
+	.menus_section-home .menus_block {
+		flex-direction: column;
+	}
+	.menus_section-home .menus_category {
+		flex-basis: auto;
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+	}
+	
+
+
+
+
+
+
+
+
+
+
 	
 }
 
