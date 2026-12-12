@@ -1455,7 +1455,7 @@ footer {
 
 
 
-@media screen and (max-width: 1536px) {
+@media screen and (max-width: 1535px) {
 	.container {
 		width: 1200px;
 	}
@@ -1539,7 +1539,7 @@ footer {
 
 
 
-@media screen and (max-width: 1280px) {
+@media screen and (max-width: 1279px) {
 	.container {
 		width: 960px;
 	}
@@ -1741,7 +1741,7 @@ footer {
 
 
 
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 1023px) {
 	.header_content {
 		display: none;
 	}
@@ -2082,7 +2082,7 @@ footer {
 
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 767px) {
 	.hero_section-home .review_block,
 
 	.menus_section-home,
@@ -2213,7 +2213,7 @@ footer {
 
 
 
-@media (max-width: 576px) {
+@media (max-width: 575px) {
 	.top_bar,
 	.header_content,
 	main,
