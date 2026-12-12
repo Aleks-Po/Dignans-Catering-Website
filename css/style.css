@@ -378,6 +378,9 @@ header {
 	gap: 8px;
 	align-items: center;
 }
+.hero_section-home .hero_details .button_group a img {
+	display: block;
+}
 .hero_section-home .hero_details .button_group a:last-child {
 	background: var(--additionalColour);
 	color: var(--primaryColour);
@@ -2287,14 +2290,22 @@ footer {
 
 
 @media (max-width: 575px) {
-	main,
+	.strip_section-home,
+	.catering_card_section-home,
+	.month_special_section-home,
+	.menus_section-home,
+	.reviews_section-home,
+	.delivery_location_section-home,
 	footer {
 		display: none;
 	}
 	.container {
 		width: 100%;
-		padding: 0 16px;
 	}
+	.hero_section-home .hero_content {
+		padding: 32px 16px 50px;
+	}
+
 	.top_bar .top_bar_content {
 		padding: 10px 16px;
 	}
@@ -2319,6 +2330,23 @@ footer {
 	}
 	.mobile_header_content .order_by_email > p > span {
 		display: none;
+	}
+	.hero_section-home .hero_details h1 {
+		font-size: 36px;
+	}
+	.hero_section-home .hero_details > p {
+		width: 100%;
+	}
+	.hero_section-home .hero_details .button_group {
+		flex-direction: column;
+	}
+	.hero_section-home .hero_details .button_group a {
+		padding: 16px 0;
+		justify-content: center;
+		font-weight: 600;
+	}
+	.hero_section-home .hero_image {
+		height: 250px;
 	}
 
 }
