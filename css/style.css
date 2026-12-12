@@ -1082,6 +1082,7 @@ header {
 	display: flex;
 	gap: 8px;
 	align-items: center;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
 }
 .menus_section-home .menu_container .menu_note img {
 	display: block;
@@ -1623,10 +1624,22 @@ footer {
 		width: 400px;
 	}
 	.month_special_section-home .month_special_cards_block {
+		flex-direction: row;
+	}
+	.month_special_section-home .month_offer {
 		flex-direction: column;
 	}
+	.month_special_section-home .month_offer > img {
+		border-radius: 24px 24px 0 0;
+		height: 250px;
+	}
 	.month_special_section-home .discount_block {
-		flex-direction: row;
+		flex-direction: column;
+		justify-content: flex-start;
+	}
+	.month_special_section-home .discount_icon_block {
+		min-width: 50px;
+		height: 50px;
 	}
 	.menus_section-home .menus_block {
 		gap: 32px;
@@ -1808,7 +1821,7 @@ footer {
 	}
 	.mobile_header_content .order_burger_buttons .mobile_nav_button {
 		background: var(--additionalColour);
-		border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
+		border: 1px solid color-mix(in srgb, var(--primaryColour) 30%, transparent);
 		border-radius: 50%;
 		width: 40px;
 		height: 40px;
@@ -2083,15 +2096,9 @@ footer {
 
 
 @media screen and (max-width: 767px) {
-	.hero_section-home .review_block,
-
-	.menus_section-home,
-	.reviews_section-home,
-	.delivery_location_section-home,
-	footer {
+	.hero_section-home .review_block {
 		display: none;
 	}
-	
 	.container {
 		width: 540px;
 	}
@@ -2123,11 +2130,9 @@ footer {
 		/* width: fit-content; */
 		background: var(--additionalColour);
 		border-radius: 16px;
-		border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
+		border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
 		padding: 12px 16px;
 		align-items: center;
-		
-
 	}
 	.hero_section-home .mobile_review_block .user_icons img {
 		display: inline-block;
@@ -2182,6 +2187,74 @@ footer {
 	.catering_card_section-home .catering_card_info > img {
 		border-radius: 20px 20px 0 0;
 	}
+	.month_special_section-home .month_offer {
+		flex-direction: column;
+		border-radius: 20px;
+	}
+	.month_special_section-home .month_offer > img {
+		border-radius: 20px 20px 0 0;
+		height: 225px;
+	}
+	.month_special_section-home .month_offer_details :nth-child(4) {
+		font-size: 30px;
+	}
+	.month_special_section-home .discount_item {
+		flex-direction: column;
+		padding: 22px;
+		flex: 1;
+		border-radius: 20px;
+	}
+	.month_special_section-home .discount_icon_block {
+		min-width: auto;
+		width: 44px;
+		height: 44px;
+	}
+	.menus_section-home .category_btn {
+		gap: 16px;
+	}
+	.menus_section-home .category_btn .menu_category_icon {
+		min-width: 40px;
+		height: 40px;
+	}
+	.menus_section-home .category_btn .button_title h4 {
+		font-size: 15px;
+	}
+	.menus_section-home .category_btn .button_title h4 > span {
+		display: none;
+	}
+	.menus_section-home .category_btn .button_title p {
+		font-size: 13px;
+	}
+	.menus_section-home .menu_container .print_button {
+		width: 40px;
+		height: 40px;
+	}
+	.reviews_section-home .review_box {
+		border-radius: 20px;
+		border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
+		gap: 32px;
+	}
+	.delivery_location_section-home .delivery_location_block {
+		margin: 0;
+		border-radius: 20px;
+	}
+	.footer_content .footer_title_block {
+		flex-direction: column;
+	}
+	.footer_content .footer_title {
+		width: 100%;
+	}
+	.footer_details_block {
+		flex-direction: column-reverse;
+	}
+	.footer_content .useful_links_box_wrap {
+		row-gap: 60px;
+		column-gap: normal;
+	}
+	.footer_content .short_website_slogan_block {
+		width: 100%;
+	}
+	
 }
 
 
@@ -2214,18 +2287,39 @@ footer {
 
 
 @media (max-width: 575px) {
-	.top_bar,
-	.header_content,
 	main,
 	footer {
 		display: none;
 	}
-
 	.container {
 		width: 100%;
 		padding: 0 16px;
 	}
-
+	.top_bar .top_bar_content {
+		padding: 10px 16px;
+	}
+	.mobile_header_content {
+		padding: 17px 16px;
+	}
+	.mobile_header_content .mobile_navigation {
+		max-width: 60%;
+	}
+	.mobile_header_content .website_logo_container {
+		gap: 8px;
+	}
+	.mobile_header_content .website_name h2 {
+		font-size: 20px;
+	}
+	.mobile_header_content .website_name p {
+		letter-spacing: 1.8px;
+		font-size: 9px;
+	}
+	.mobile_header_content .website_name p > span {
+		display: none;
+	}
+	.mobile_header_content .order_by_email > p > span {
+		display: none;
+	}
 
 }
 
