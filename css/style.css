@@ -77,6 +77,7 @@ body {
 
 img {
 	object-fit: cover;
+	display: block;
 }
 
 a {
@@ -106,7 +107,8 @@ a {
 	width: 100%;
 	transition: width 0.3s ease-in-out;
 }
-.website_navLinks_container .current_page{
+.website_navLinks_container .current_page,
+.hero_section-menu .breadcrumb_container .current_page {
 	color: var(--primaryColour);
 }
 .website_navLinks_container .current_page::after {
@@ -503,6 +505,114 @@ header {
 	font-size: 16px;
 	line-height: 1.3;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.hero_section-menu {
+	background: rgba(243, 234, 219, 0.7);
+}
+.hero_section-menu .hero_content {
+	padding: 64px 0;
+}
+.hero_section-menu .breadcrumb_container {
+	display: flex;
+	gap: 8px;
+	font-family: "DMSans";
+	align-items: center;
+	margin: 0 0 16px 0;
+}
+.hero_section-menu .breadcrumb_container a {
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 50%, transparent);
+	font-size: 14px;
+	font-weight: 500;
+}
+.hero_section-menu .hero_details {
+	display: flex;
+	justify-content: space-between;
+}
+.hero_section-menu .hero_title {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	width: 50%;
+}
+.hero_section-menu .hero_title h1 {
+	font-size: 60px;
+	letter-spacing: -1.5px;
+	font-family: "Fraunces";
+	font-weight: 600;
+	margin: 0;
+}
+.hero_section-menu .hero_title h1 > span {
+	font-family: "Fraunces-Italic";
+	color: var(--accentColour);
+	font-weight: 500;
+}
+.hero_section-menu .hero_title p {
+	font-family: "DMSans";
+	margin: 0;
+	font-size: 18px;
+	color: var(--generalFontColour);
+	line-height: 1.5;
+}
+.hero_section-menu .print_all_menus_button {
+	align-self: flex-end;
+}
+.hero_section-menu .print_all_menus_button button {
+	outline-style: none;
+	padding: 14px 24px;
+	border-radius: 99px;
+	font-family: "DMSans";
+	display: flex;
+	align-items: center;
+	color: var(--secondaryColour);
+	background: var(--primaryColour);
+	cursor: pointer;
+	font-weight: 600;
+	gap: 8px;
+	border: none;
+}
+.hero_section-menu .print_all_menus_button button img {
+	width: 14px;
+	height: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -970,7 +1080,8 @@ header {
 }
 .menus_section-home .category_btn:hover .arrowIcon,
 .menus_section-home .category_btn:active .arrowIcon,
-.menus_section-home .category_btn:focus .arrowIcon {
+.menus_section-home .category_btn:focus .arrowIcon,
+.menus_section-home .category_btn.active .arrowIcon {
 	content: url(../assets/images/menus_section-home/arrow_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn.active {
@@ -978,9 +1089,6 @@ header {
 }
 .menus_section-home .category_btn.active .menu_category_icon {
 	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
-}
-.menus_section-home .category_btn.active .button_direction_symbol img {
-	content: url(../assets/images/menus_section-home/arrow_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn .button_details {
 	display: flex;
@@ -1124,6 +1232,17 @@ header {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 .reviews_section-home {
 	background: var(--additionalColour);
 }
@@ -1169,6 +1288,10 @@ header {
 }
 .reviews_section-home .review_box.highlighted_review_box {
 	background: var(--primaryColour);
+}
+.reviews_section-home .review_box .review_star_rating {
+	display: flex;
+	gap: 4px;
 }
 .reviews_section-home .review_box p {
 	font-size: 18px;
@@ -1483,7 +1606,8 @@ footer {
 	.hero_section-home .hero_details h1 {
 		font-size: 60px;
 	}
-	.hero_section-home .hero_details > p {
+	.hero_section-home .hero_details > p,
+	.hero_section-menu .hero_title p {
 		font-size: 17px;
 	}
 	.hero_section-home .hero_image .promotional_block1 h2 {
@@ -1591,10 +1715,12 @@ footer {
 	.website_navAdditionalLinks_container .order_by_email {
 		padding: 12px 16px;
 	}
-	.hero_section-home .hero_details h1 {
+	.hero_section-home .hero_details h1,
+	.hero_section-menu .hero_title h1 {
 		font-size: 50px;
 	}
-	.hero_section-home .hero_details > p {
+	.hero_section-home .hero_details > p,
+	.hero_section-menu .hero_title p {
 		font-size: 16px;
 	}
 	.hero_section-home .hero_details .button_group a {
@@ -1744,7 +1870,16 @@ footer {
 	.footer_content .useful_links_box {
 		flex-grow: 1;
 	}
+
+
+
+
+
+	.hero_section-menu .hero_title {
+		width: 60%;
+	}
 }
+
 
 
 
@@ -1793,10 +1928,6 @@ footer {
 	.menus_section-home .menu {
 		scroll-margin-top: 120px;
 	}
-
-
-
-
 
 /* MOBILE NAVIGATION - START */
 	.mobile_header_content {
@@ -1866,7 +1997,6 @@ footer {
 			opacity 0.3s ease-in-out,
 			visibility 0.3s ease-in-out;
 		inset: 0;
-
 	}
 	.mobile_header_content .mobile_navigation_wrap {
 		display: flex;
@@ -1893,7 +2023,6 @@ footer {
 			transform 0.3s ease-in-out,
 			visibility 0.3s ease-in-out;
 			overflow-y: auto;
-
 	}
 	.mobile_header_content .mobile_navigation ul {
 		padding: 0;
@@ -1936,10 +2065,6 @@ footer {
 	}
 /* MOBILE NAVIGATION - FINISH */
 
-
-
-
-
 	.hero_section-home .hero_content {
 		padding: 40px 0 80px;
 		flex-direction: column-reverse;
@@ -1966,7 +2091,8 @@ footer {
 	.hero_section-home .hero_image .promotional_block2 .promotional_details p {
 		font-size: 14px;
 	}
-	.hero_section-home .hero_details h1 {
+	.hero_section-home .hero_details h1,
+	.hero_section-menu .hero_title h1 {
 		font-size: 44px;
 	}
 	.hero_section-home .hero_details > p {
@@ -1984,6 +2110,9 @@ footer {
 	}
 	.strip_section-home .strip_content .strip_item {
 		margin: 0;
+	}
+	.hero_section-menu .hero_title {
+		width: 70%;
 	}
 	.catering_card_section-home .catering_card_content,
 	.month_special_section-home,
@@ -2135,7 +2264,8 @@ footer {
 	.hero_section-home .hero_content {
 		flex-direction: column;
 	}
-	.hero_section-home .hero_details h1 {
+	.hero_section-home .hero_details h1,
+	.hero_section-menu .hero_title h1 {
 		font-size: 40px;
 	}
 	.hero_section-home .hero_details .button_group a {
@@ -2280,7 +2410,24 @@ footer {
 	.footer_content .short_website_slogan_block {
 		width: 100%;
 	}
-	
+
+
+
+
+
+	.hero_section-menu .hero_details {
+		flex-direction: column;
+		gap: 32px;
+	}
+	.hero_section-menu .hero_title {
+		width: auto;
+	}
+	.hero_section-menu .print_all_menus_button {
+		align-self: flex-start;
+	}
+	.hero_section-menu .print_all_menus_button button {
+		padding: 12px 22px;
+	}
 }
 
 
@@ -2318,12 +2465,13 @@ footer {
 	}
 	.hero_section-home .hero_content,
 	.catering_card_section-home .catering_card_content,
-	.menus_section-home .menus_content {
+	.menus_section-home .menus_content,
+	.hero_section-menu .hero_content {
 		padding: 46px 16px 50px;
 	}
 	.month_special_section-home,
 	.reviews_section-home,
-	.delivery_location_section-home,
+	.delivery_location_section-home
 	footer {
 		padding: 46px 0 50px;
 	}
@@ -2364,7 +2512,8 @@ footer {
 	.reviews_section-home .reviews_title_block :last-child span {
 		display: none;
 	}
-	.hero_section-home .hero_details h1 {
+	.hero_section-home .hero_details h1,
+	.hero_section-menu .hero_content h1 {
 		font-size: 36px;
 	}
 	.hero_section-home .hero_details > p {
@@ -2540,6 +2689,13 @@ footer {
 	}
 	.footer_content .useful_links_box ul {
 		gap: 8px;
+	}
+
+
+
+
+	.hero_section-menu .hero_content {
+		width: auto;
 	}
 
 }
