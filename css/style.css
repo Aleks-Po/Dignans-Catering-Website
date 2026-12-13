@@ -934,32 +934,38 @@ header {
 }
 .menus_section-home .category_btn:hover #officeLunchIcon,
 .menus_section-home .category_btn:active #officeLunchIcon,
-.menus_section-home .category_btn:focus #officeLunchIcon {
+.menus_section-home .category_btn:focus #officeLunchIcon,
+.menus_section-home .category_btn.active #officeLunchIcon {
 	content: url(../assets/images/menus_section-home/office_lunch_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover #breakfastIcon,
 .menus_section-home .category_btn:active #breakfastIcon,
-.menus_section-home .category_btn:focus #breakfastIcon {
+.menus_section-home .category_btn:focus #breakfastIcon,
+.menus_section-home .category_btn.active #breakfastIcon {
 	content: url(../assets/images/menus_section-home/breakfast_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover #hotForkIcon,
 .menus_section-home .category_btn:active #hotForkIcon,
-.menus_section-home .category_btn:focus #hotForkIcon {
+.menus_section-home .category_btn:focus #hotForkIcon,
+.menus_section-home .category_btn.active #hotForkIcon {
 	content: url(../assets/images/menus_section-home/hot_fork_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover #canapesIcon,
 .menus_section-home .category_btn:active #canapesIcon,
-.menus_section-home .category_btn:focus #canapesIcon {
+.menus_section-home .category_btn:focus #canapesIcon,
+.menus_section-home .category_btn.active #canapesIcon {
 	content: url(../assets/images/menus_section-home/canapes_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover #barbecueIcon,
 .menus_section-home .category_btn:active #barbecueIcon,
-.menus_section-home .category_btn:focus #barbecueIcon {
+.menus_section-home .category_btn:focus #barbecueIcon,
+.menus_section-home .category_btn.active #barbecueIcon {
 	content: url(../assets/images/menus_section-home/barbecue_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover #celebrationIcon,
 .menus_section-home .category_btn:active #celebrationIcon,
-.menus_section-home .category_btn:focus #celebrationIcon {
+.menus_section-home .category_btn:focus #celebrationIcon,
+.menus_section-home .category_btn.active #celebrationIcon {
 	content: url(../assets/images/menus_section-home/celebration_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn:hover .arrowIcon,
@@ -972,9 +978,6 @@ header {
 }
 .menus_section-home .category_btn.active .menu_category_icon {
 	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
-}
-.menus_section-home .category_btn.active .menu_category_icon img {
-	content: url(../assets/images/menus_section-home/office_lunch_ACTIVE_icon.svg);
 }
 .menus_section-home .category_btn.active .button_direction_symbol img {
 	content: url(../assets/images/menus_section-home/arrow_ACTIVE_icon.svg);
