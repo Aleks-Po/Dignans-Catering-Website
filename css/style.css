@@ -120,6 +120,9 @@ a {
 	font-weight: 600;
 	font-size: 14px;
 }
+#scroll-up-index-page {
+	scroll-margin-top: 120px;
+}
 
 
 
@@ -156,6 +159,7 @@ a {
 	top: 0;
 	z-index: 10;
 }
+
 
 
 
@@ -969,6 +973,12 @@ header {
 .menus_section-home .category_btn.active .menu_category_icon {
 	background: color-mix(in srgb, var(--additionalColour) 10%, transparent);
 }
+.menus_section-home .category_btn.active .menu_category_icon img {
+	content: url(../assets/images/menus_section-home/office_lunch_ACTIVE_icon.svg);
+}
+.menus_section-home .category_btn.active .button_direction_symbol img {
+	content: url(../assets/images/menus_section-home/arrow_ACTIVE_icon.svg);
+}
 .menus_section-home .category_btn .button_details {
 	display: flex;
 	gap: 16px;
@@ -1002,13 +1012,11 @@ header {
 	flex-basis: 700px;
 	flex-grow: 1;
 }
-
-.menus_section-home .menus_block .breakfasts,
-.menus_section-home .menus_block .buffut,
-.menus_section-home .menus_block .canapes,
-.menus_section-home .menus_block .barbecue,
-.menus_section-home .menus_block .celebration {
+.menus_section-home .menus_block .menu_container {
 	display: none;
+}
+.menus_section-home .menus_block .menu_container.active {
+	display: block;
 }
 .menus_section-home .menu_container .tile_block {
 	padding: 0 0 24px;
@@ -1778,6 +1786,9 @@ footer {
 	}
 	header {
 		height: auto;
+	}
+	.menus_section-home .menu {
+		scroll-margin-top: 120px;
 	}
 
 
