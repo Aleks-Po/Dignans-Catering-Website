@@ -1326,12 +1326,20 @@ header {
 .menu_section_menu .menu_nav_content a:focus #celebrationNav {
 	content: url(../assets/images/menus_section-menu/celebration_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_section #breakfastBlock {
+.menu_section_menu .menu_section #breakfastBlock,
+.menu_section_menu .menu_section #lunchBlock,
+.menu_section_menu .menu_section #hotPorkBlock,
+.menu_section_menu .menu_section #canapesBlock,
+.menu_section_menu .menu_section #barbecueBlock,
+.menu_section_menu .menu_section #celebrationBlock {
 	scroll-margin-top: 160px;
 }
 .menu_section_menu .menu_section {
-	height: 1500px;
+	/* height: 1500px; */
 	flex: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 32px;
 }
 .menu_section_menu .menu_block {
 	border-radius: 24px;
@@ -1367,7 +1375,7 @@ header {
 	font-family: "Fraunces";
 	font-size: 24px;
 	font-weight: 600;
-	margin: 0 0 3px 0;
+	margin: 0 0 4px 0;
 }
 .menu_section_menu .menu_block .title_content_wrap p {
 	font-family: "DMSans";
@@ -1389,37 +1397,46 @@ header {
 	padding: 8px 16px;
 	font-weight: 600;
 	font-family: "DMSans";
+	cursor: pointer;
 }
 .menu_section_menu .menu_block .content_block {
 	padding: 32px;
 	display: grid;
 	grid-template-columns: repeat(2, 1fr);
-	row-gap: 32px;
+	row-gap: 40px;
 	column-gap: 60px;
 }
-.menu_section_menu .menu_block .content_block .dish_block {
+.menu_section_menu .menu_block .dish_block {
 	display: flex;
 	justify-content: space-between;
 	gap: 40px;
 }
-.menu_section_menu .menu_block .content_block .dish_block .title h4 {
+.menu_section_menu .menu_block .dish_block .title h4 {
 	font-family: "DMSans";
 	font-weight: 600;
 	font-size: 16px;
 	margin: 0 0 4px 0;
 }
-.menu_section_menu .menu_block .content_block .dish_block .title p {
+.menu_section_menu .menu_block .dish_block .title p {
 	font-size: 14px;
 	color: var(--generalFontColour);
 	font-family: "DMSans";
 	margin: 0;
 	line-height: 1.5;
 }
-.menu_section_menu .menu_block .content_block .dish_block .price p {
+.menu_section_menu .menu_block .dish_block .price p {
 	font-family: "Fraunces";
 	font-size: 18px;
 	font-weight: 600;
 	margin: 0;
+}
+.menu_section_menu .menu_block .dish_block .price .n_price {
+	font-family: "Fraunces";
+	font-size: 14px;
+	font-weight: 500;
+	margin: 0;
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 45%, transparent);
+	font-family: "DMSans";
 }
 
 
