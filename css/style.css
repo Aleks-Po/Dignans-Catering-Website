@@ -1465,6 +1465,9 @@ header {
 
 
 
+
+
+
 .reviews_section-home {
 	background: var(--additionalColour);
 }
@@ -2100,6 +2103,10 @@ footer {
 	.hero_section-menu .hero_title {
 		width: 60%;
 	}
+	.menu_section_menu .menu_block .content_block {
+		row-gap: 32px;
+		column-gap: 50px;
+	}
 }
 
 
@@ -2438,6 +2445,29 @@ footer {
 	.footer_content .footer_title {
 		width: 60%;
 	}
+
+
+
+
+
+
+
+
+
+
+	.menu_section_menu .menu_nav_section {
+		display: none;
+	}
+	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap {
+		min-width: 44px;
+		height: 44px;
+	}
+	.menu_section_menu .menu_block .title_content_wrap h3 {
+		font-size: 22px;
+	}
+	.menu_section_menu .menu_block .dish_block .price p {
+		font-size: 17px;
+	}
 }
 
 
@@ -2637,6 +2667,11 @@ footer {
 
 
 
+
+
+
+
+
 	.hero_section-menu .hero_details {
 		flex-direction: column;
 		gap: 32px;
@@ -2649,6 +2684,14 @@ footer {
 	}
 	.hero_section-menu .print_all_menus_button button {
 		padding: 12px 22px;
+	}
+	.menu_section_menu .menu_block .content_block {
+		display: flex;
+		flex-direction: column;
+		gap: 40px;
+	}
+	.menu_section_menu .menu_block .dish_block {
+		gap: 32px;
 	}
 }
 
@@ -2688,7 +2731,8 @@ footer {
 	.hero_section-home .hero_content,
 	.catering_card_section-home .catering_card_content,
 	.menus_section-home .menus_content,
-	.hero_section-menu .hero_content {
+	.hero_section-menu .hero_content,
+	.menu_section_menu .menu_content {
 		padding: 46px 16px 50px;
 	}
 	.month_special_section-home,
@@ -2916,6 +2960,12 @@ footer {
 
 
 
+
+
+
+
+
+
 	.hero_section-menu .hero_content {
 		width: auto;
 	}
@@ -2928,5 +2978,37 @@ footer {
 		font-weight: 500;
 		padding: 14px 0;
 	}
-
+	.menu_section_menu .menu_block {
+		border-radius: 20px;
+	}
+	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap {
+		min-width: 40px;
+		height: 40px;
+	}
+	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap img {
+		height: 13px;
+	}
+	.menu_section_menu .menu_block .title_block {
+		padding:  32px 24px;
+		border-radius: 20px 20px 0 0;
+		flex-direction: column;
+		gap: 16px;
+		align-items: normal;
+	}
+	.menu_section_menu .menu_block .title_block .title_details span {
+		display: none;
+	}
+	.menu_section_menu .menu_block button {
+		justify-content: center;
+	}
+	.menu_section_menu .menu_block .content_block {
+		padding: 32px 24px;
+		gap: 32px;
+	}
+	.menu_section_menu .menu_block .dish_block {
+		gap: 16px;
+	}
+	.menu_section_menu .menu_block .dish_block .price p {
+		font-size: 16px;
+	}
 }
