@@ -1742,6 +1742,7 @@ header {
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
+	margin: 0 0 40px 0;
 }
 .contact_section-contact .enquiry_category p {
 	font-family: "DMSans";
@@ -1750,16 +1751,16 @@ header {
 	color: var(--primaryColour);
 	margin: 0;
 }
-.contact_section-contact .enquiry_category_buttons {
-	/* display: flex;
+.contact_section-contact .enquiry_category_wrap {
+	display: flex;
 	flex-wrap: wrap;
-	gap: 8px; */
+	gap: 8px;
 }
-.contact_section-contact .enquiry_category_buttons .category_option input {
+.contact_section-contact .enquiry_category_wrap .category_option input {
 	position: absolute;
 	opacity: 0;
 }
-.contact_section-contact .enquiry_category_buttons .category_option label {
+.contact_section-contact .enquiry_category_wrap .category_option label {
 	outline-style: none;
 	border-radius: 99px;
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 20%, transparent);
@@ -1775,47 +1776,108 @@ header {
 	width: fit-content;
 	cursor: pointer;
 }
-.contact_section-contact .enquiry_category_buttons .category_option label:active,
-.contact_section-contact .enquiry_category_buttons .category_option label:focus,
-.contact_section-contact .enquiry_category_buttons .category_option label:hover,
-.contact_section-contact .enquiry_category_buttons .category_option input:checked + label,
+.contact_section-contact .enquiry_category_wrap .category_option label:active,
+.contact_section-contact .enquiry_category_wrap .category_option label:focus,
+.contact_section-contact .enquiry_category_wrap .category_option label:hover,
+.contact_section-contact .enquiry_category_wrap .category_option input:checked + label,
 .contact_section-contact .enquiry_category_buttons .category_option input:focus-visible + label {
 	background: var(--primaryColour);
 	color: var(--secondaryColour);
 }
-.contact_section-contact .enquiry_category_buttons .category_option label img {
+.contact_section-contact .enquiry_category_wrap .category_option label img {
 	width: 14px;
 }
-.contact_section-contact .enquiry_category_buttons .category_option label[for="officeLunches"]:active img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="officeLunches"]:focus img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="officeLunches"]:hover img,
-.contact_section-contact .enquiry_category_buttons .category_option input:checked + label[for="officeLunches"] img,
-.contact_section-contact .enquiry_category_buttons .category_option input:focus-visible + label[for="officeLunches"] img {
+.contact_section-contact .enquiry_category_wrap .category_option label[for="officeLunches"]:active img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="officeLunches"]:focus img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="officeLunches"]:hover img,
+.contact_section-contact .enquiry_category_wrap .category_option input:checked + label[for="officeLunches"] img,
+.contact_section-contact .enquiry_category_wrap .category_option input:focus-visible + label[for="officeLunches"] img {
 	content: url(../assets/images/contact_form/office_lunch_ACTIVE_icon.svg);
 }
-.contact_section-contact .enquiry_category_buttons .category_option label[for="corporateEvent"]:active img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="corporateEvent"]:focus img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="corporateEvent"]:hover img,
-.contact_section-contact .enquiry_category_buttons .category_option input:checked + label[for="corporateEvent"] img,
-.contact_section-contact .enquiry_category_buttons .category_option input:focus-visible + label[for="corporateEvent"] img {
+.contact_section-contact .enquiry_category_wrap .category_option label[for="corporateEvent"]:active img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="corporateEvent"]:focus img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="corporateEvent"]:hover img,
+.contact_section-contact .enquiry_category_wrap .category_option input:checked + label[for="corporateEvent"] img,
+.contact_section-contact .enquiry_category_wrap .category_option input:focus-visible + label[for="corporateEvent"] img {
 	content: url(../assets/images/contact_form/corporate_event_ACTIVE_icon.svg);
 }
-.contact_section-contact .enquiry_category_buttons .category_option label[for="barbecue"]:active img
-.contact_section-contact .enquiry_category_buttons .category_option label[for="barbecue"]:focus img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="barbecue"]:hover img,
-.contact_section-contact .enquiry_category_buttons .category_option input:checked + label[for="barbecue"] img,
-.contact_section-contact .enquiry_category_buttons .category_option input:focus-visible + label[for="barbecue"] img {
+.contact_section-contact .enquiry_category_wrap .category_option label[for="barbecue"]:active img
+.contact_section-contact .enquiry_category_wrap .category_option label[for="barbecue"]:focus img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="barbecue"]:hover img,
+.contact_section-contact .enquiry_category_wrap .category_option input:checked + label[for="barbecue"] img,
+.contact_section-contact .enquiry_category_wrap .category_option input:focus-visible + label[for="barbecue"] img {
 	content: url(../assets/images/contact_form/barbecue_ACTIVE_icon.svg);
 }
-.contact_section-contact .enquiry_category_buttons .category_option label[for="celebration"]:active img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="celebration"]:focus img,
-.contact_section-contact .enquiry_category_buttons .category_option label[for="celebration"]:hover img,
-.contact_section-contact .enquiry_category_buttons .category_option input:checked + label[for="celebration"] img,
-.contact_section-contact .enquiry_category_buttons .category_option input:focus-visible + label[for="celebration"] img {
+.contact_section-contact .enquiry_category_wrap .category_option label[for="celebration"]:active img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="celebration"]:focus img,
+.contact_section-contact .enquiry_category_wrap .category_option label[for="celebration"]:hover img,
+.contact_section-contact .enquiry_category_wrap .category_option input:checked + label[for="celebration"] img,
+.contact_section-contact .enquiry_category_wrap .category_option input:focus-visible + label[for="celebration"] img {
 	content: url(../assets/images/contact_form/celebration_ACTIVE_icon.svg);
 }
+.contact_section-contact .form_box {
+	display: flex;
+	flex-direction: column;
+	gap: 26px;
+}
+.contact_section-contact .form_box .row_item,
+.contact_section-contact .form_box .item_wrap.row_item {
+	display: flex;
+	gap: 26px;
+	flex-direction: row;
+}
 
+.contact_section-contact .form_box .item_wrap,
+.contact_section-contact .form_box .item_wrap .details_wrap {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
 
+.contact_section-contact .form_box .item_wrap label {
+	font-size: 14px;
+	color: var(--primaryColour);
+	font-family: "DMSans";
+	font-weight: 500;
+}
+.contact_section-contact .form_box .item_wrap input {
+	outline-style: none;
+	padding: 13px 16px;
+	color: var(--primaryColour);
+	background: color-mix(in srgb, var(--secondaryColour) 50%, transparent);
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
+	border-radius: 12px;
+	font-size: 14px;
+	font-family: "DMSans";
+}
+.contact_section-contact .form_box .item_wrap input[type="date"] {
+	text-transform: uppercase;
+	font-family: "DMSans";
+	cursor: pointer;
+}
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-text,
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-day-field,
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-month-field,
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-year-field  {
+	color: #9CA3AF;
+}
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-text,
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-day-field,
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-month-field,
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-year-field  {
+	color: var(--primaryColour);
+}
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-calendar-picker-indicator {
+	background-image: url(../assets/images/contact_form/calendar_icon_INACTIVE.svg);
+	background-repeat: no-repeat;
+	background-size: contain;
+	height: 16px;
+	color: transparent;
+}
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-calendar-picker-indicator {
+	background-image: url(../assets/images/contact_form/calendar_icon_ACTIVE.svg);
+	
+}
 
 
 

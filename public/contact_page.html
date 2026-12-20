@@ -195,11 +195,9 @@
 				</div>
 
 				<form action="" id="enquiryForm">
-					<div class="enquiry_category">
-						<label for=""></label>
-						
+					<div class="enquiry_category">	
 						<p>What's it for?</p>
-						<div class="enquiry_category_buttons">
+						<div class="enquiry_category_wrap">
 							<div class="category_option">
 								<input type="radio" name="category_type" id="officeLunches" value="Office lunches">
 
@@ -234,6 +232,48 @@
 						</div>
 					</div>
 
+					<div class="form_box">
+
+						<div class="row_item">
+							<div class="item_wrap">
+								<label for="fullName">Full name *</label>
+								<input type="text" name="Name" id="fullName">
+							</div>
+							<div class="item_wrap">
+								<label for="companyName">Company</label>
+								<input type="text" name="Company Name" id="companyName">
+							</div>
+						</div>
+
+						<div class="row_item">
+							<div class="item_wrap">
+								<label for="userEmail">Email *</label>
+								<input type="text" name="User email" id="userEmail">
+							</div>
+							<div class="item_wrap">
+								<label for="userPhone">Phone</label>
+								<input type="text" name="User phone" id="userPhone">
+							</div>
+						</div>
+
+						<div class="row_item">
+							<div class="item_wrap">
+								<label for="userEventDate">Event date</label>
+								<input type="date" name="User event date" id="userEventDate" required>
+							</div>
+							<div class="item_wrap row_item">
+								<div class="details_wrap">
+									<label for="eventGuests">Guests</label>
+									<input type="number" name="Event guests" id="eventGuests">
+								</div>
+								<div class="details_wrap">
+									<label for="userPostcode">Postcode</label>
+									<input type="text" name="User postcode" id="userPostcode">
+								</div>
+							</div>
+						</div>
+
+					</div>
 				</form>
 
 				
