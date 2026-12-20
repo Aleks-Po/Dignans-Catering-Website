@@ -1819,6 +1819,7 @@ header {
 	display: flex;
 	flex-direction: column;
 	gap: 26px;
+	margin: 0 0 52px 0;
 }
 .contact_section-contact .form_box .row_item,
 .contact_section-contact .form_box .item_wrap.row_item {
@@ -1826,21 +1827,22 @@ header {
 	gap: 26px;
 	flex-direction: row;
 }
-
 .contact_section-contact .form_box .item_wrap,
 .contact_section-contact .form_box .item_wrap .details_wrap {
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
+	width: 100%;
 }
-
 .contact_section-contact .form_box .item_wrap label {
 	font-size: 14px;
 	color: var(--primaryColour);
 	font-family: "DMSans";
 	font-weight: 500;
 }
-.contact_section-contact .form_box .item_wrap input {
+.contact_section-contact .form_box .item_wrap input,
+.contact_section-contact .form_box .item_wrap select,
+.contact_section-contact .form_box .item_wrap textarea {
 	outline-style: none;
 	padding: 13px 16px;
 	color: var(--primaryColour);
@@ -1858,13 +1860,18 @@ header {
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-text,
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-day-field,
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-month-field,
-.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-year-field  {
-	color: #9CA3AF;
+.contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-year-field,
+.contact_section-contact .form_box .item_wrap select:invalid,
+.contact_section-contact .form_box .item_wrap select option[value=""],
+.contact_section-contact .form_box .item_wrap textarea::placeholder {
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 40%, transparent);
 }
 .contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-text,
 .contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-day-field,
 .contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-month-field,
-.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-year-field  {
+.contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-year-field,
+.contact_section-contact .form_box .item_wrap select,
+.contact_section-contact .form_box .item_wrap select option {
 	color: var(--primaryColour);
 }
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-calendar-picker-indicator {
@@ -1876,8 +1883,12 @@ header {
 }
 .contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-calendar-picker-indicator {
 	background-image: url(../assets/images/contact_form/calendar_icon_ACTIVE.svg);
-	
 }
+.contact_section-contact .form_box .item_wrap textarea {
+	min-height: 120px;
+	resize: vertical;
+}
+
 
 
 
