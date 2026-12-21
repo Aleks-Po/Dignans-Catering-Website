@@ -2323,10 +2323,6 @@ footer {
 	.menus_section-home .menus_block {
 		flex-wrap: nowrap
 	}
-	.menus_section-home .menus_category,
-	.menus_section-home .menu_container {
-		flex-basis: auto;
-	}
 	.menus_section-home .category_btn .menu_category_icon {
 		width: 42px;
 		height: 42px;
