@@ -187,147 +187,177 @@
 				</div>
 			</div>
 
-
-			<div class="contact_form_container">
-				<div class="form_title">
-					<h1>Send a catering enquiry</h1>
-					<p>Tell us a little about what you need and we'll put together a tailored quote.</p>
-				</div>
-
-				<form action="" id="enquiryForm">
-					<div class="enquiry_category">	
-						<p>What's it for?</p>
-						<div class="enquiry_category_wrap">
-							<div class="category_option">
-								<input type="radio" name="category_type" id="officeLunches" value="Office lunches">
-
-								<label for="officeLunches">
-									<img src="../assets/images/contact_form/office_lunch_INACTIVE_icon.svg" alt="">Office lunches
-								</label>
-							</div>
-
-							<div class="category_option">
-								<input type="radio" name="category_type" id="corporateEvent" value="Corporate event">
-
-								<label for="corporateEvent">
-									<img src="../assets/images/contact_form/corporate_event_INACTIVE_icon.svg" alt="">Corporate event
-								</label>
-							</div>
-
-							<div class="category_option">
-								<input type="radio" name="category_type" id="barbecue" value="Barbecue">
-
-								<label for="barbecue">
-									<img src="../assets/images/contact_form/barbecue_INACTIVE_icon.svg" alt="">Barbecue
-								</label>
-							</div>
-							
-							<div class="category_option">
-								<input type="radio" name="category_type" id="celebration" value="Celebration">
-
-								<label for="celebration">
-									<img src="../assets/images/contact_form/celebration_INACTIVE_icon.svg" alt="">Celebration
-								</label>
-							</div>
-						</div>
+			<div class="contact_navigation_wrap">
+				<div class="contact_form_container">
+					<div class="form_title">
+						<h1>Send a catering enquiry</h1>
+						<p>Tell us a little about what you need and we'll put together a tailored quote.</p>
 					</div>
 
-					<div class="form_box">
+					<form action="" id="enquiryForm">
+						<div class="enquiry_category">	
+							<p>What's it for?</p>
+							<div class="enquiry_category_wrap">
+								<div class="category_option">
+									<input type="radio" name="category_type" id="officeLunches" value="Office lunches">
 
-						<div class="row_item">
-							<div class="item_wrap">
-								<label for="fullName">Full name *</label>
-								<input type="text" name="Name" id="fullName">
-							</div>
-							<div class="item_wrap">
-								<label for="companyName">Company</label>
-								<input type="text" name="Company Name" id="companyName">
-							</div>
-						</div>
-
-						<div class="row_item">
-							<div class="item_wrap">
-								<label for="userEmail">Email *</label>
-								<input type="email" name="User email" id="userEmail">
-							</div>
-							<div class="item_wrap">
-								<label for="userPhone">Phone</label>
-								<input type="tel" name="User phone" id="userPhone">
-							</div>
-						</div>
-
-						<div class="row_item">
-							<div class="item_wrap">
-								<label for="userEventDate">Event date</label>
-								<input type="date" name="User event date" id="userEventDate" required>
-							</div>
-							<div class="item_wrap row_item">
-								<div class="details_wrap">
-									<label for="eventGuests">Guests</label>
-									<input type="number" name="Event guests" id="eventGuests">
+									<label for="officeLunches">
+										<img src="../assets/images/contact_form/office_lunch_INACTIVE_icon.svg" alt="">Office lunches
+									</label>
 								</div>
-								<div class="details_wrap">
-									<label for="userPostcode">Postcode</label>
-									<input type="text" name="User postcode" id="userPostcode">
+
+								<div class="category_option">
+									<input type="radio" name="category_type" id="corporateEvent" value="Corporate event">
+
+									<label for="corporateEvent">
+										<img src="../assets/images/contact_form/corporate_event_INACTIVE_icon.svg" alt="">Corporate event
+									</label>
+								</div>
+
+								<div class="category_option">
+									<input type="radio" name="category_type" id="barbecue" value="Barbecue">
+
+									<label for="barbecue">
+										<img src="../assets/images/contact_form/barbecue_INACTIVE_icon.svg" alt="">Barbecue
+									</label>
+								</div>
+								
+								<div class="category_option">
+									<input type="radio" name="category_type" id="celebration" value="Celebration">
+
+									<label for="celebration">
+										<img src="../assets/images/contact_form/celebration_INACTIVE_icon.svg" alt="">Celebration
+									</label>
 								</div>
 							</div>
 						</div>
 
-						<div class="row_item">
-							<div class="item_wrap">
-								<label for="userBudget">Budget per person</label>
-								<select name="User Budget" id="userBudget" required>
-									<option value="" disabled selected>Choose your budget</option>
-									<option value="5.00-10.00">£5.00 - £10.00</option>
-									<option value="10.00-15.00">£10.00 - £15.00</option>
-									<option value="15.00-20.00">£15.00 - £20.00</option>
-								</select>
+						<div class="form_box">
+
+							<div class="row_item">
+								<div class="item_wrap">
+									<label for="fullName">Full name *</label>
+									<input type="text" name="Name" id="fullName">
+								</div>
+								<div class="item_wrap">
+									<label for="companyName">Company</label>
+									<input type="text" name="Company Name" id="companyName">
+								</div>
 							</div>
-							
-						</div>
 
-						<div class="row_item">
-							<div class="item_wrap">
-								<label for="userWords">Tell us more *</label>
-								<textarea name="User words" id="userWords" placeholder="e.g. Weekly lunch for 20 staff, two vegans and one coeliac, delivered to our office every Friday at 12:30…"></textarea>
+							<div class="row_item">
+								<div class="item_wrap">
+									<label for="userEmail">Email *</label>
+									<input type="email" name="User email" id="userEmail">
+								</div>
+								<div class="item_wrap">
+									<label for="userPhone">Phone</label>
+									<input type="tel" name="User phone" id="userPhone">
+								</div>
 							</div>
-						</div>
 
-					</div>
-
-					<div class="submit_box">
-						<div class="security_box"><img src="../assets/images/contact_form/padlock_icon.svg" alt=""> <span>We'll only use your details to reply to your enquiry.</span></div>
-						<button type="submit" id="enquiryForm">Send enquiry <img src="../assets/images/contact_form/plane_icone.svg" alt=""></button>
-					</div>
-				</form>
-
-				
-			</div>
-
-			<div class="navigation_container">
-				<div class="map_box">
-					<div class="map_section">
-						<div class="dignans_pin">
-							<span>Dignans Café-Brasserie</span>
-							<div class="dignans_pin_img_wrap">
-								<img src="../assets/images/contact_form/dignans_pin_icon.svg" alt="">
+							<div class="row_item">
+								<div class="item_wrap">
+									<label for="userEventDate">Event date</label>
+									<input type="date" name="User event date" id="userEventDate" required>
+								</div>
+								<div class="item_wrap row_item">
+									<div class="details_wrap">
+										<label for="eventGuests">Guests</label>
+										<input type="number" name="Event guests" id="eventGuests">
+									</div>
+									<div class="details_wrap">
+										<label for="userPostcode">Postcode</label>
+										<input type="text" name="User postcode" id="userPostcode">
+									</div>
+								</div>
 							</div>
-							
+
+							<div class="row_item">
+								<div class="item_wrap">
+									<label for="userBudget">Budget per person</label>
+									<select name="User Budget" id="userBudget" required>
+										<option value="" disabled selected>Choose your budget</option>
+										<option value="5.00-10.00">£5.00 - £10.00</option>
+										<option value="10.00-15.00">£10.00 - £15.00</option>
+										<option value="15.00-20.00">£15.00 - £20.00</option>
+									</select>
+								</div>
+								
+							</div>
+
+							<div class="row_item">
+								<div class="item_wrap">
+									<label for="userWords">Tell us more *</label>
+									<textarea name="User words" id="userWords" placeholder="e.g. Weekly lunch for 20 staff, two vegans and one coeliac, delivered to our office every Friday at 12:30…"></textarea>
+								</div>
+							</div>
+
 						</div>
-					</div>
-					<div class="address_section">
-						<div class="address_details">
-							<p>24 Broughton Street</p>
-							<span>Edinburgh EH1 3RH &middot; Free parking after 6pm</span>
+
+						<div class="submit_box">
+							<div class="security_box"><img src="../assets/images/contact_form/padlock_icon.svg" alt=""> <span>We'll only use your details to reply to your enquiry.</span></div>
+							<button type="submit" id="enquiryForm">Send enquiry <img src="../assets/images/contact_form/plane_icone.svg" alt=""></button>
 						</div>
-						<a href="https://maps.app.goo.gl/yyD9dGCN3Umiw5Ux5" target="_blank"><img src="../assets/images/contact_form/map_direction_icon.svg" alt=""></a>
-					</div>
+					</form>
 				</div>
 
-				<div class="hours_box"></div>
+				<div class="navigation_container">
+					<div class="map_box">
+						<div class="map_section">
+							<div class="dignans_pin">
+								<span>Dignans Café-Brasserie</span>
+								<div class="dignans_pin_img_wrap">
+									<img src="../assets/images/location_section-contact/dignans_pin_icon.svg" alt="">
+								</div>
+								
+							</div>
+						</div>
+						<div class="address_section">
+							<div class="address_details">
+								<p>24 Broughton Street</p>
+								<span>Edinburgh EH1 3RH &middot; Free parking after 6pm</span>
+							</div>
+							<a href="https://maps.app.goo.gl/yyD9dGCN3Umiw5Ux5" target="_blank"><img src="../assets/images/location_section-contact/map_direction_icon.svg" alt=""></a>
+						</div>
+					</div>
 
-				<div class="cta_box"></div>
+					<div class="hours_box">
+						<div class="hours_box_wrap">
+							<div class="title_wrap">
+								<img src="../assets/images/location_section-contact/clock_icon.svg" alt="">
+								<h4>Opening hours</h4>
+							</div>
+							<div class="details">
+								<div class="row_box">
+									<p>Monday - Friday</p>
+									<span>7:30am - 5:00pm</span>
+								</div>
+
+								<div class="row_box">
+									<p>Saturday</p>
+									<span>9:00am - 4:00pm</span>
+								</div>
+
+								<div class="row_box">
+									<p>Sunday</p>
+									<span>Events only</span>
+								</div>
+							</div>
+						</div>
+						
+					</div>
+
+					<div class="cta_box">
+						<div class="cta_box_wrap">
+							<h4>Already know what you want?</h4>
+							<p>Registered customers can skip the enquiry and order straight away by email.</p>
+							<a href="#">Order by email <img src="../assets/images/location_section-contact/arrow_icon.svg" alt=""></a>
+						</div>
+					</div>
+				</div>
 			</div>
+			
 
 		</div>
 	</div>
