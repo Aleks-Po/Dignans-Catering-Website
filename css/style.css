@@ -109,7 +109,8 @@ a {
 }
 .website_navLinks_container .current_page,
 .hero_section-menu .breadcrumb_container .current_page,
-.hero_section-contact .breadcrumb_container .current_page {
+.hero_section-contact .breadcrumb_container .current_page,
+.hero_section-about .breadcrumb_container .current_page {
 	color: var(--primaryColour);
 }
 .website_navLinks_container .current_page::after {
