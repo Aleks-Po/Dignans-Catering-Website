@@ -2311,6 +2311,74 @@ header {
 
 
 
+.care_section-about {
+	padding: 112px 0;
+}
+.care_section-about .care_content {
+	display: flex;
+	flex-direction: column;
+	gap: 60px;
+}
+.care_section-about .care_content h2 {
+	font-family: "Fraunces";
+	font-size: 46px;
+	color: var(--primaryColour);
+	font-weight: 600;
+	margin: 0;
+	text-align: center;
+}
+.care_section-about .care_content .cards_container {
+	display: flex;
+	gap: 24px;
+}
+.care_section-about .card {
+	background: var(--additionalColour);
+	border-radius: 24px;
+	padding: 28px;
+	flex: 1;
+}
+.care_section-about .card .image_wrap {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: color-mix(in srgb, var(--accentColour) 10%, transparent);
+	border-radius: 16px;
+	width: 48px;
+	height: 48px;
+	margin: 0 0 20px 0;
+}
+.care_section-about .card h3 {
+	color: var(--primaryColour);
+	font-family: "Fraunces";
+	font-size: 20px;
+	margin: 0 0 8px 0;
+	font-weight: 600;
+}
+.care_section-about .card p {
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 60%, transparent);
+	font-family: "DMSans";
+	font-size: 14px;
+	margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 footer {
 	background: #173022;
@@ -2517,7 +2585,8 @@ footer {
 		font-size: 60px;
 	}
 	.hero_section-home .hero_details > p,
-	.hero_section-menu .hero_title p {
+	.hero_section-menu .hero_title p,
+	.hero_section-about .hero_title p {
 		font-size: 17px;
 	}
 	.hero_section-home .hero_image .promotional_block1 h2 {
