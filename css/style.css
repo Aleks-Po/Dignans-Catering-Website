@@ -2302,16 +2302,6 @@ header {
 
 
 
-
-
-
-
-
-
-
-
-
-
 .care_section-about {
 	padding: 150px 0;
 }
@@ -2362,16 +2352,6 @@ header {
 	font-size: 14px;
 	margin: 0;
 }
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -2456,6 +2436,63 @@ header {
 
 
 
+
+
+
+
+
+
+.cta_section-about {
+	padding: 150px 0 95px;
+}
+.cta_section-about .cta_content .company_info_container {
+	display: flex;
+	gap: 40px;
+}
+.cta_section-about .company_info_container .info_block {
+	background: rgba(243, 234, 219, 0.7);
+	border-radius: 24px;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
+	padding: 43px 40px;
+	flex: 1;
+}
+.cta_section-about .company_info_container .info_block .title {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0 0 20px 0; 
+}
+.cta_section-about .company_info_container .info_block .title img {
+	width: 20px;
+	margin: 0;
+}
+.cta_section-about .company_info_container .info_block .title h2 {
+	font-family: "Fraunces";
+	font-size: 30px;
+	color: var(--primaryColour);
+	font-weight: 600;
+	margin: 0;
+}
+.cta_section-about .company_info_container .info_block .title p {
+	font-family: "DMSans";
+	margin: 0;
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 60%, transparent);
+}
+.cta_section-about .company_info_container .info_block .suppliers_block {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.cta_section-about .company_info_container .info_block .suppliers_block p {
+	border-radius: 99px;
+	background: var(--additionalColour);
+	font-size: 14px;
+	font-weight: 500;
+	font-family: "DMSans";
+	margin: 0;
+	padding: 8px 16px;
+	color: var(--primaryColour);
+}
 
 
 
