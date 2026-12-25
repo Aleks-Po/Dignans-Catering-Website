@@ -2506,6 +2506,7 @@ header {
 	flex-direction: column;
 	padding: 40px;
 	gap: 50px;
+	justify-content: space-between;
 }
 .cta_section-about .visit_block .title {
 	margin: 0 0 24px 0;
