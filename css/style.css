@@ -2419,6 +2419,9 @@ header {
 	width: 90px;
 	margin: 0 0 20px 0;
 }
+.team_section-about .card_container .card .details {
+	text-align: center;
+}
 .team_section-about .card_container .card h3 {
 	font-family: "Fraunces";
 	color: var(--secondaryColour);
@@ -2816,7 +2819,6 @@ footer {
 	.footer_content .short_website_slogan_block {
 		width: 30%;
 	}
-
 }
 
 
@@ -2881,11 +2883,13 @@ footer {
 	}
 	.hero_section-home .hero_details h1,
 	.hero_section-menu .hero_title h1,
-	.hero_section-contact .hero_title h1 {
+	.hero_section-contact .hero_title h1,
+	.hero_section-about .hero_title h1 {
 		font-size: 50px;
 	}
 	.hero_section-home .hero_details > p,
-	.hero_section-menu .hero_title p {
+	.hero_section-menu .hero_title p,
+	.hero_section-about .hero_title p {
 		font-size: 16px;
 	}
 	.hero_section-home .hero_details .button_group a {
@@ -2921,7 +2925,10 @@ footer {
 	.catering_card_section-home .catering_card_content h1,
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
-	.reviews_section-home .reviews_title_block h1 {
+	.reviews_section-home .reviews_title_block h1,
+	.about_section-about .story_block .title_container h2,
+	.care_section-about .care_content h2,
+	.team_section-about .title_wrap .details h2 {
 		font-size: 40px;
 		width: 100%;
 	}
@@ -3045,6 +3052,16 @@ footer {
 
 
 
+
+
+
+
+
+
+
+
+
+
 	.hero_section-menu .hero_title {
 		width: 60%;
 	}
@@ -3052,6 +3069,16 @@ footer {
 		row-gap: 32px;
 		column-gap: 50px;
 	}
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3097,6 +3124,71 @@ footer {
 	.contact_section-contact form .security_box {
 		width: 60%;
 		gap: 8px;
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	.hero_section-about .hero_title,
+	.team_section-about .title_wrap .details {
+		gap: 40px;
+	}
+	.hero_section-about .hero_title h1,
+	.team_section-about .title_wrap .details h2 {
+		width: 80%;
+	}
+	.hero_section-about .hero_title p,
+	.team_section-about .title_wrap .details p {
+		width: 40%;
+	}
+	.hero_section-about .hero_content .banner_container {
+		height: 400px;
+	}
+	.hero_section-about .hero_content .banner_container span {
+		font-size: 18px;
+	}
+	.hero_section-about .strip_section-about .item h2 {
+		font-size: 40px;
+	}
+	.about_section-about .story_block .quote_block img {
+		width: 48px;
+	}
+	.about_section-about .story_block .quote_block .details p {
+		width: auto;
+	}
+	.care_section-about .card {
+		padding: 22px;
+	}
+	.care_section-about .card .image_wrap {
+		width: 44px;
+		height: 44px;
+	}
+	.care_section-about .card .image_wrap img {
+		width: 16px;
+	}
+	.care_section-about .card h3 {
+		font-size: 18px;
+	}
+	.team_section-about .card_container .card img {
+		width: 70px;
+		height: 70px;
+		border-width: 3px;
 	}
 }
 
@@ -3184,7 +3276,6 @@ footer {
 		font-family: "DMSans";
 		font-weight: 600;
 		font-size: 14px;
-		/* box-shadow: 0 10px 15px 0 color-mix(in srgb, var(--accentColour) 25%, transparent); */
 	}
 	.mobile_header_content .order_by_email > p {
 		margin: 0;
@@ -3313,7 +3404,8 @@ footer {
 	}
 	.hero_section-home .hero_details h1,
 	.hero_section-menu .hero_title h1,
-	.hero_section-contact .hero_title h1 {
+	.hero_section-contact .hero_title h1,
+	.hero_section-about .hero_title h1 {
 		font-size: 44px;
 	}
 	.hero_section-home .hero_details > p {
@@ -3349,7 +3441,10 @@ footer {
 	.catering_card_section-home .catering_card_content h1,
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
-	.reviews_section-home .reviews_title_block h1 {
+	.reviews_section-home .reviews_title_block h1,
+	.about_section-about .story_block .title_container h2,
+	.care_section-about .care_content h2,
+	.team_section-about .title_wrap .details h2 {
 		font-size: 38px;
 	}
 	.month_special_section-home .discount_icon_block {
@@ -3498,6 +3593,88 @@ footer {
 		height: 200px;
 	}
 	
+
+
+
+
+
+
+
+
+
+	.hero_section-about .hero_title {
+		flex-direction: column;
+		gap: 16px;
+	}
+	.hero_section-about .hero_title h1,
+	.hero_section-about .hero_title p,
+	.about_section-about .story_block .title_container p,
+	.team_section-about .title_wrap .details h2,
+	.team_section-about .title_wrap .details p {
+		width: auto;
+	}
+	.hero_section-about .hero_content .banner_container {
+		height: 300px;
+	}
+	.hero_section-about .strip_section-about {
+		gap: 40px;
+		padding: 40px 0;
+	}
+	.hero_section-about .strip_section-about .item {
+		flex: 1;
+	}
+	.hero_section-about .strip_section-about .item h2 {
+		font-size: 36px;
+	}
+	.about_section-about,
+	.care_section-about {
+		padding: 80px 0;
+	}
+	.about_section-about .date_block .item::before {
+		width: 20px;
+		height: 20px;
+		margin: -6px 0 0 -48px;
+	}
+	.about_section-about .story_block .quote_block {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+	.care_section-about .care_content .cards_container {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.team_section-about .title_wrap .details {
+		flex-direction: column;
+		gap: 16px;
+	}
+	.team_section-about .title_wrap .details p {
+		align-self: flex-start;
+	}
+	.team_section-about .title_wrap {
+		margin: 0 0 40px 0;
+	}
+	.team_section-about .card_container {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.team_section-about .card_container .card {
+		flex-direction: row;
+		gap: 16px;
+	}
+	.team_section-about .card_container .card .details {
+		text-align: left;
+	}
+	.team_section-about .card_container .card img {
+		margin: 0;
+		width: 65px;
+		height: 65px;
+	}
+	.cta_section-about .cta_content .company_info_container {
+		grid-template-columns: 1fr;
+	}
+	.cta_section-about {
+		padding: 95px 0;
+	}
 }
 
 
@@ -3548,7 +3725,8 @@ footer {
 	}
 	.hero_section-home .hero_details h1,
 	.hero_section-menu .hero_title h1,
-	.hero_section-contact .hero_title h1 {
+	.hero_section-contact .hero_title h1,
+	.hero_section-about .hero_title h1 {
 		font-size: 40px;
 	}
 	.hero_section-home .hero_details .button_group a {
@@ -3750,6 +3928,44 @@ footer {
 	.contact_section-contact form .security_box {
 		width: 50%;
 	}
+
+
+
+
+
+
+
+
+
+
+	.hero_section-about .hero_content .banner_container {
+		border-radius: 32px;
+	}
+	.hero_section-about .strip_section-about {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		justify-self: center;
+		column-gap: 80px;
+		padding: 64px 0 0;	
+	}
+	.hero_section-about .strip_section-about .item h2 {
+		font-size: 30px;
+	}
+	.about_section-about .about_content {
+		flex-direction: column;
+	}
+	.about_section-about .story_block .quote_block {
+		flex-direction: row;
+	}
+	.care_section-about .care_content {
+		gap: 32px;
+	}
+	.care_section-about .care_content h2 {
+		text-align: left;
+	}
+	.team_section-about .card_container .card {
+		flex-direction: column;
+	}
 }
 
 
@@ -3791,14 +4007,19 @@ footer {
 	.hero_section-menu .hero_content,
 	.menu_section_menu .menu_content,
 	.hero_section-contact .hero_content,
-	.contact_section-contact .contact_content {
-		padding: 46px 16px 50px;
+	.contact_section-contact .contact_content,
+	.hero_section-about .hero_content,
+	.about_section-about .about_content,
+	.care_section-about .care_content,
+	.team_section-about .team_content,
+	.cta_section-about .cta_content {
+		padding: 64px 16px 76px;
 	}
 	.month_special_section-home,
 	.reviews_section-home,
 	.delivery_location_section-home
 	footer {
-		padding: 46px 0 50px;
+		padding: 64px 0 76px;
 	}
 	.strip_section-home .strip_content,
 	.month_special_section-home .month_special_content,
@@ -3839,7 +4060,8 @@ footer {
 	}
 	.hero_section-home .hero_details h1,
 	.hero_section-menu .hero_content h1,
-	.hero_section-contact .hero_title h1 {
+	.hero_section-contact .hero_title h1,
+	.hero_section-about .hero_title h1 {
 		font-size: 36px;
 	}
 	.hero_section-home .hero_details > p {
@@ -3865,7 +4087,9 @@ footer {
 	.catering_card_section-home .catering_card_content > span,
 	.month_special_section-home .subtitle_block span,
 	.menus_section-home .menus_title span,
-	.reviews_section-home .reviews_title_block > span:first-child {
+	.reviews_section-home .reviews_title_block > span:first-child,
+	.about_section-about .story_block .title_container span,
+	.team_section-about .title_wrap span {
 		font-size: 12px;
 		letter-spacing: 2.15px;
 		font-weight: 600;
@@ -3873,7 +4097,10 @@ footer {
 	.catering_card_section-home .catering_card_content h1,
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
-	.reviews_section-home .reviews_title_block h1 {
+	.reviews_section-home .reviews_title_block h1,
+	.about_section-about .story_block .title_container h2,
+	.care_section-about .care_content h2,
+	.team_section-about .title_wrap .details h2 {
 		font-size: 30px;
 	}
 	.catering_card_section-home .catering_card_block {
@@ -4130,5 +4357,79 @@ footer {
 	}
 	.contact_section-contact .navigation_container .map_box .address_section {
 		gap: 16px;
+	}
+
+
+
+
+
+
+
+
+
+
+	.hero_section-about .hero_content,
+	.about_section-about .about_content,
+	.care_section-about .care_content,
+	.team_section-about .team_content,
+	.cta_section-about .cta_content {
+		width: auto;
+	}
+	.hero_section-about .hero_content .banner_container,
+	.care_section-about .card,
+	.team_section-about .card_container .card,
+	.cta_section-about .company_info_container .info_block,
+	.cta_section-about .visit_block {
+		border-radius: 20px;
+	}
+	.hero_section-about .hero_content .banner_container span {
+		font-size: 16px;
+	}
+	.hero_section-about .strip_section-about,
+	.care_section-about .care_content .cards_container,
+	.team_section-about .card_container {
+		grid-template-columns: 1fr;
+		justify-self: auto;
+		padding: 40px 0 0;
+	}
+	.about_section-about,
+	.care_section-about,
+	.team_section-about,
+	.cta_section-about,
+	.care_section-about .care_content .cards_container {
+		padding: 0;
+	}
+	.about_section-about .date_block {
+		margin: 0 0 0 16px;
+	}
+	.about_section-about .date_block .item::before {
+		margin: -5px 0 0 -47px;
+	}
+	.about_section-about .date_block .item h3 {
+		font-size: 22px;
+	}
+	.care_section-about .care_content .cards_container {
+		gap: 16px;
+	}
+	.team_section-about .title_wrap {
+		margin: 0 0 32px 0;
+	}
+	.team_section-about .card_container .card img {
+		width: 60px;
+		height: 60px;
+	}
+	.team_section-about .card_container .card .details {
+		text-align: center;
+	}
+	.cta_section-about .cta_content .company_info_container {
+		gap: 32px;
+	}
+	.cta_section-about .company_info_container .info_block,
+	.cta_section-about .visit_block {
+		padding: 32px 20px;
+	}
+	.cta_section-about .company_info_container .info_block .title h2,
+	.cta_section-about .visit_block .title h2 {
+		font-size: 24px;
 	}
 }
