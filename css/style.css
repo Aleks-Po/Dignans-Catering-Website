@@ -433,7 +433,7 @@ header {
 	font-family: "DMSans";
 }
 .hero_section-home .hero_image {
-	background: url(../assets/images/hero_section-home/hero_image.jpg);
+	background: url(../assets/images/home_page/hero_section/hero_image.webp);
 	background-repeat: no-repeat;
 	background-size: cover;
 	height: 580px;
@@ -916,6 +916,7 @@ header {
 .month_special_section-home .month_offer > img {
 	border-radius: 24px 0 0 24px;
 	display: block;
+	width: 370px;
 }
 .month_special_section-home .month_offer_details {
 	padding: 28px;
@@ -1356,13 +1357,13 @@ header {
 
 
 
-.menu_section_menu .menu_content {
+.menu_section-menu .menu_content {
 	padding: 100px 0;
 	display: flex;
 	align-items: flex-start;
 	gap: 32px;
 }
-.menu_section_menu .menu_nav_section {
+.menu_section-menu .menu_nav_section {
 	background: var(--additionalColour);
 	border-radius: 24px;
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
@@ -1370,10 +1371,10 @@ header {
 	position: sticky;
 	top: 160px;
 }
-.menu_section_menu .menu_nav_content {
+.menu_section-menu .menu_nav_content {
 	padding: 12px;
 }
-.menu_section_menu .menu_nav_content h5 {
+.menu_section-menu .menu_nav_content h5 {
 	font-size: 12px;
 	font-family: "DMSans";
 	text-transform: uppercase;
@@ -1383,15 +1384,15 @@ header {
 	letter-spacing: 2.16px;
 	padding: 12px 12px 0;
 }
-.menu_section_menu .menu_nav_links_wrap {
+.menu_section-menu .menu_nav_links_wrap {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
 }
-.menu_section_menu .menu_nav_content img {
+.menu_section-menu .menu_nav_content img {
 	height: auto;
 }
-.menu_section_menu .menu_nav_content a {
+.menu_section-menu .menu_nav_content a {
 	padding: 12px;
 	color: var(--primaryColour);
 	font-size: 14px;
@@ -1402,66 +1403,66 @@ header {
 	align-items: center;
 	border-radius: 12px;
 }
-.menu_section_menu .menu_nav_content a:hover,
-.menu_section_menu .menu_nav_content a:active,
-.menu_section_menu .menu_nav_content a:focus {
+.menu_section-menu .menu_nav_content a:hover,
+.menu_section-menu .menu_nav_content a:active,
+.menu_section-menu .menu_nav_content a:focus {
 	background: var(--primaryColour);
 	color: var(--secondaryColour);
 	font-weight: 500;
 }
-.menu_section_menu .menu_nav_content a:hover #breakfastNav,
-.menu_section_menu .menu_nav_content a:active #breakfastNav,
-.menu_section_menu .menu_nav_content a:focus #breakfastNav {
+.menu_section-menu .menu_nav_content a:hover #breakfastNav,
+.menu_section-menu .menu_nav_content a:active #breakfastNav,
+.menu_section-menu .menu_nav_content a:focus #breakfastNav {
 	content: url(../assets/images/menus_section-menu/breakfast_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_nav_content a:hover #lunchNav,
-.menu_section_menu .menu_nav_content a:active #lunchNav,
-.menu_section_menu .menu_nav_content a:focus #lunchNav {
+.menu_section-menu .menu_nav_content a:hover #lunchNav,
+.menu_section-menu .menu_nav_content a:active #lunchNav,
+.menu_section-menu .menu_nav_content a:focus #lunchNav {
 	content: url(../assets/images/menus_section-menu/office_lunch_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_nav_content a:hover #hotForkNav,
-.menu_section_menu .menu_nav_content a:active #hotForkNav,
-.menu_section_menu .menu_nav_content a:focus #hotForkNav {
+.menu_section-menu .menu_nav_content a:hover #hotForkNav,
+.menu_section-menu .menu_nav_content a:active #hotForkNav,
+.menu_section-menu .menu_nav_content a:focus #hotForkNav {
 	content: url(../assets/images/menus_section-menu/hot_fork_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_nav_content a:hover #canapesNav,
-.menu_section_menu .menu_nav_content a:active #canapesNav,
-.menu_section_menu .menu_nav_content a:focus #canapesNav {
+.menu_section-menu .menu_nav_content a:hover #canapesNav,
+.menu_section-menu .menu_nav_content a:active #canapesNav,
+.menu_section-menu .menu_nav_content a:focus #canapesNav {
 	content: url(../assets/images/menus_section-menu/canapes_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_nav_content a:hover #barbecueNav,
-.menu_section_menu .menu_nav_content a:active #barbecueNav,
-.menu_section_menu .menu_nav_content a:focus #barbecueNav {
+.menu_section-menu .menu_nav_content a:hover #barbecueNav,
+.menu_section-menu .menu_nav_content a:active #barbecueNav,
+.menu_section-menu .menu_nav_content a:focus #barbecueNav {
 	content: url(../assets/images/menus_section-menu/barbecue_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_nav_content a:hover #celebrationNav,
-.menu_section_menu .menu_nav_content a:active #celebrationNav,
-.menu_section_menu .menu_nav_content a:focus #celebrationNav {
+.menu_section-menu .menu_nav_content a:hover #celebrationNav,
+.menu_section-menu .menu_nav_content a:active #celebrationNav,
+.menu_section-menu .menu_nav_content a:focus #celebrationNav {
 	content: url(../assets/images/menus_section-menu/celebration_ACTIVE_icon.svg);
 }
-.menu_section_menu .menu_section #breakfastBlock,
-.menu_section_menu .menu_section #lunchBlock,
-.menu_section_menu .menu_section #hotPorkBlock,
-.menu_section_menu .menu_section #canapesBlock,
-.menu_section_menu .menu_section #barbecueBlock,
-.menu_section_menu .menu_section #celebrationBlock {
+.menu_section-menu .menu_section #breakfastBlock,
+.menu_section-menu .menu_section #lunchBlock,
+.menu_section-menu .menu_section #hotPorkBlock,
+.menu_section-menu .menu_section #canapesBlock,
+.menu_section-menu .menu_section #barbecueBlock,
+.menu_section-menu .menu_section #celebrationBlock {
 	scroll-margin-top: 160px;
 }
-.menu_section_menu .menu_section {
+.menu_section-menu .menu_section {
 	/* height: 1500px; */
 	flex: 1;
 	display: flex;
 	flex-direction: column;
 	gap: 32px;
 }
-.menu_section_menu .menu_block {
+.menu_section-menu .menu_block {
 	border-radius: 24px;
 	background: var(--additionalColour);
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
 	display: flex;
 	flex-direction: column;
 }
-.menu_section_menu .menu_block .title_block {
+.menu_section-menu .menu_block .title_block {
 	background: #f2f6f3;
 	border-bottom: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
 	padding: 24px 32px;
@@ -1470,12 +1471,12 @@ header {
 	align-items: center;
 	border-radius: 24px 24px 0 0;
 }
-.menu_section_menu .menu_block .title_content_wrap {
+.menu_section-menu .menu_block .title_content_wrap {
 	display: flex;
 	align-items: center;
 	gap: 16px;
 }
-.menu_section_menu .menu_block .title_content_wrap .title_img_wrap {
+.menu_section-menu .menu_block .title_content_wrap .title_img_wrap {
 	background: var(--primaryColour);
 	min-width: 48px;
 	height: 48px;
@@ -1484,21 +1485,21 @@ header {
 	justify-content: center;
 	border-radius: 16px;
 }
-.menu_section_menu .menu_block .title_content_wrap h3 {
+.menu_section-menu .menu_block .title_content_wrap h3 {
 	font-family: "Fraunces";
 	font-size: 24px;
 	font-weight: 600;
 	margin: 0 0 4px 0;
 	color: var(--primaryColour);
 }
-.menu_section_menu .menu_block .title_content_wrap p {
+.menu_section-menu .menu_block .title_content_wrap p {
 	font-family: "DMSans";
 	font-size: 14px;
 	color: var(--generalFontColour);
 	margin: 0;
 	line-height: 1.3;
 }
-.menu_section_menu .menu_block button {
+.menu_section-menu .menu_block button {
 	outline-style: none;
 	border-radius: 99px;
 	display: flex;
@@ -1513,38 +1514,38 @@ header {
 	font-family: "DMSans";
 	cursor: pointer;
 }
-.menu_section_menu .menu_block .content_block {
+.menu_section-menu .menu_block .content_block {
 	padding: 32px;
 	display: grid;
 	grid-template-columns: repeat(2, 1fr);
 	row-gap: 40px;
 	column-gap: 60px;
 }
-.menu_section_menu .menu_block .dish_block {
+.menu_section-menu .menu_block .dish_block {
 	display: flex;
 	justify-content: space-between;
 	gap: 40px;
 }
-.menu_section_menu .menu_block .dish_block .title h4 {
+.menu_section-menu .menu_block .dish_block .title h4 {
 	font-family: "DMSans";
 	font-weight: 600;
 	font-size: 16px;
 	margin: 0 0 4px 0;
 }
-.menu_section_menu .menu_block .dish_block .title p {
+.menu_section-menu .menu_block .dish_block .title p {
 	font-size: 14px;
 	color: var(--generalFontColour);
 	font-family: "DMSans";
 	margin: 0;
 	line-height: 1.5;
 }
-.menu_section_menu .menu_block .dish_block .price p {
+.menu_section-menu .menu_block .dish_block .price p {
 	font-family: "Fraunces";
 	font-size: 18px;
 	font-weight: 600;
 	margin: 0;
 }
-.menu_section_menu .menu_block .dish_block .price .n_price {
+.menu_section-menu .menu_block .dish_block .price .n_price {
 	font-family: "Fraunces";
 	font-size: 14px;
 	font-weight: 500;
@@ -1573,7 +1574,7 @@ header {
 
 
 .reviews_section-home,
-.about_section-about {
+.story_section-about {
 	background: var(--additionalColour);
 }
 .reviews_section-home .reviews_content {
@@ -2173,21 +2174,21 @@ header {
 
 
 
-.about_section-about {
+.story_section-about {
 	padding: 150px 0 95px;
 }
-.about_section-about .about_content {
+.story_section-about .story_content {
 	display: flex;
 	gap: 70px;
 }
-.about_section-about .story_block,
-.about_section-about .date_block {
+.story_section-about .story_block,
+.story_section-about .date_block {
 	flex: 1;
 }
-.about_section-about .story_block .title_container {
+.story_section-about .story_block .title_container {
 	margin: 0 0 32px 0;
 }
-.about_section-about .story_block .title_container span {
+.story_section-about .story_block .title_container span {
 	font-family: "DMSans";
 	font-weight: 600;
 	font-size: 14px;
@@ -2197,26 +2198,26 @@ header {
 	display: inline-block;
 	margin: 0 0 12px 0;
 }
-.about_section-about .story_block .title_container h2 {
+.story_section-about .story_block .title_container h2 {
 	font-family: "Fraunces";
 	font-size: 46px;
 	color: var(--primaryColour);
 	font-weight: 600;
 	margin: 0 0 12px 0;
 }
-.about_section-about .story_block .title_container p {
+.story_section-about .story_block .title_container p {
 	color: var(--generalFontColour);
 	font-family: "DMSans";
 	line-height: 1.5;
 	width: 75%;
 }
-.about_section-about .story_block .title_container p:not(:last-child) {
+.story_section-about .story_block .title_container p:not(:last-child) {
 	margin: 0 0 12px 0;
 }
-.about_section-about .story_block .title_container p:last-child {
+.story_section-about .story_block .title_container p:last-child {
 	margin: 0;
 }
-.about_section-about .story_block .quote_block {
+.story_section-about .story_block .quote_block {
 	border-radius: 16px;
 	padding: 20px;
 	display: flex;
@@ -2225,43 +2226,43 @@ header {
 	align-items: center;
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
 }
-.about_section-about .story_block .quote_block .details {
+.story_section-about .story_block .quote_block .details {
 	display: flex;
 	flex-direction: column;
 	gap: 6px;
 }
-.about_section-about .story_block .quote_block .details img {
+.story_section-about .story_block .quote_block .details img {
 	width: 56px;
 	height: 56px;
 	border-radius: 50%;
 }
-.about_section-about .story_block .quote_block .details p {
+.story_section-about .story_block .quote_block .details p {
 	font-family: "Fraunces-Italic";
 	color: var(--primaryColour);
 	margin: 0;
 	width: 70%;
 	line-height: 1.5;
 }
-.about_section-about .story_block .quote_block .details span,
-.about_section-about .date_block .item p {
+.story_section-about .story_block .quote_block .details span,
+.story_section-about .date_block .item p {
 	font-family: "DMSans";
 	color: color-mix(in srgb, var(--brighterGeneralFontColour) 55%, transparent);
 	margin: 0;
 }
-.about_section-about .date_block {
+.story_section-about .date_block {
 	border-left: 2px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
 	display: flex;
 	flex-direction: column;
 	gap: 40px;
 }
 
-.about_section-about .date_block .item {
+.story_section-about .date_block .item {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
 	padding: 0 0 0 32px;
 }
-.about_section-about .date_block .item::before {
+.story_section-about .date_block .item::before {
 	content: "";
 	width: 24px;
 	height: 24px;
@@ -2272,20 +2273,20 @@ header {
 	position: absolute;
 	margin: -8px 0 0 -50px;
 }
-.about_section-about .date_block .item.present::before {
+.story_section-about .date_block .item.present::before {
 	background: var(--accentColour);
 	content: url(../assets/images/about_section-about/star_icon.svg);
 	display: flex;
 	align-items: center;
 	justify-content: center;
 }
-.about_section-about .date_block .item span {
+.story_section-about .date_block .item span {
 	font-family: "DMSans";
 	font-weight: 600;
 	font-size: 14px;
 	color: var(--accentColour);
 }
-.about_section-about .date_block .item h3 {
+.story_section-about .date_block .item h3 {
 	font-family: "Fraunces";
 	color: var(--primaryColour);
 	margin: 0;
@@ -2926,7 +2927,7 @@ footer {
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
 	.reviews_section-home .reviews_title_block h1,
-	.about_section-about .story_block .title_container h2,
+	.story_section-about .story_block .title_container h2,
 	.care_section-about .care_content h2,
 	.team_section-about .title_wrap .details h2 {
 		font-size: 40px;
@@ -2950,6 +2951,7 @@ footer {
 	.month_special_section-home .month_offer > img {
 		border-radius: 24px 24px 0 0;
 		height: 250px;
+		width: 100%;
 	}
 	.month_special_section-home .discount_block {
 		flex-direction: column;
@@ -3065,7 +3067,7 @@ footer {
 	.hero_section-menu .hero_title {
 		width: 60%;
 	}
-	.menu_section_menu .menu_block .content_block {
+	.menu_section-menu .menu_block .content_block {
 		row-gap: 32px;
 		column-gap: 50px;
 	}
@@ -3166,10 +3168,10 @@ footer {
 	.hero_section-about .strip_section-about .item h2 {
 		font-size: 40px;
 	}
-	.about_section-about .story_block .quote_block img {
+	.story_section-about .story_block .quote_block img {
 		width: 48px;
 	}
-	.about_section-about .story_block .quote_block .details p {
+	.story_section-about .story_block .quote_block .details p {
 		width: auto;
 	}
 	.care_section-about .card {
@@ -3442,7 +3444,7 @@ footer {
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
 	.reviews_section-home .reviews_title_block h1,
-	.about_section-about .story_block .title_container h2,
+	.story_section-about .story_block .title_container h2,
 	.care_section-about .care_content h2,
 	.team_section-about .title_wrap .details h2 {
 		font-size: 38px;
@@ -3542,17 +3544,17 @@ footer {
 
 
 
-	.menu_section_menu .menu_nav_section {
+	.menu_section-menu .menu_nav_section {
 		display: none;
 	}
-	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap {
+	.menu_section-menu .menu_block .title_content_wrap .title_img_wrap {
 		min-width: 44px;
 		height: 44px;
 	}
-	.menu_section_menu .menu_block .title_content_wrap h3 {
+	.menu_section-menu .menu_block .title_content_wrap h3 {
 		font-size: 22px;
 	}
-	.menu_section_menu .menu_block .dish_block .price p {
+	.menu_section-menu .menu_block .dish_block .price p {
 		font-size: 17px;
 	}
 	.hero_section-contact .hero_title {
@@ -3608,7 +3610,7 @@ footer {
 	}
 	.hero_section-about .hero_title h1,
 	.hero_section-about .hero_title p,
-	.about_section-about .story_block .title_container p,
+	.story_section-about .story_block .title_container p,
 	.team_section-about .title_wrap .details h2,
 	.team_section-about .title_wrap .details p {
 		width: auto;
@@ -3626,16 +3628,16 @@ footer {
 	.hero_section-about .strip_section-about .item h2 {
 		font-size: 36px;
 	}
-	.about_section-about,
+	.story_section-about,
 	.care_section-about {
 		padding: 80px 0;
 	}
-	.about_section-about .date_block .item::before {
+	.story_section-about .date_block .item::before {
 		width: 20px;
 		height: 20px;
 		margin: -6px 0 0 -48px;
 	}
-	.about_section-about .story_block .quote_block {
+	.story_section-about .story_block .quote_block {
 		flex-direction: column;
 		align-items: flex-start;
 	}
@@ -3894,12 +3896,12 @@ footer {
 	.hero_section-menu .print_all_menus_button button {
 		padding: 12px 22px;
 	}
-	.menu_section_menu .menu_block .content_block {
+	.menu_section-menu .menu_block .content_block {
 		display: flex;
 		flex-direction: column;
 		gap: 40px;
 	}
-	.menu_section_menu .menu_block .dish_block {
+	.menu_section-menu .menu_block .dish_block {
 		gap: 32px;
 	}
 
@@ -3951,10 +3953,10 @@ footer {
 	.hero_section-about .strip_section-about .item h2 {
 		font-size: 30px;
 	}
-	.about_section-about .about_content {
+	.story_section-about .about_content {
 		flex-direction: column;
 	}
-	.about_section-about .story_block .quote_block {
+	.story_section-about .story_block .quote_block {
 		flex-direction: row;
 	}
 	.care_section-about .care_content {
@@ -4005,11 +4007,11 @@ footer {
 	.catering_card_section-home .catering_card_content,
 	.menus_section-home .menus_content,
 	.hero_section-menu .hero_content,
-	.menu_section_menu .menu_content,
+	.menu_section-menu .menu_content,
 	.hero_section-contact .hero_content,
 	.contact_section-contact .contact_content,
 	.hero_section-about .hero_content,
-	.about_section-about .about_content,
+	.story_section-about .about_content,
 	.care_section-about .care_content,
 	.team_section-about .team_content,
 	.cta_section-about .cta_content {
@@ -4088,7 +4090,7 @@ footer {
 	.month_special_section-home .subtitle_block span,
 	.menus_section-home .menus_title span,
 	.reviews_section-home .reviews_title_block > span:first-child,
-	.about_section-about .story_block .title_container span,
+	.story_section-about .story_block .title_container span,
 	.team_section-about .title_wrap span {
 		font-size: 12px;
 		letter-spacing: 2.15px;
@@ -4098,7 +4100,7 @@ footer {
 	.month_special_section-home .month_special_title h1,
 	.menus_section-home .menus_title > h1,
 	.reviews_section-home .reviews_title_block h1,
-	.about_section-about .story_block .title_container h2,
+	.story_section-about .story_block .title_container h2,
 	.care_section-about .care_content h2,
 	.team_section-about .title_wrap .details h2 {
 		font-size: 30px;
@@ -4266,37 +4268,37 @@ footer {
 		font-weight: 500;
 		padding: 14px 0;
 	}
-	.menu_section_menu .menu_block {
+	.menu_section-menu .menu_block {
 		border-radius: 20px;
 	}
-	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap {
+	.menu_section-menu .menu_block .title_content_wrap .title_img_wrap {
 		min-width: 40px;
 		height: 40px;
 	}
-	.menu_section_menu .menu_block .title_content_wrap .title_img_wrap img {
+	.menu_section-menu .menu_block .title_content_wrap .title_img_wrap img {
 		height: 13px;
 	}
-	.menu_section_menu .menu_block .title_block {
+	.menu_section-menu .menu_block .title_block {
 		padding:  32px 24px;
 		border-radius: 20px 20px 0 0;
 		flex-direction: column;
 		gap: 16px;
 		align-items: normal;
 	}
-	.menu_section_menu .menu_block .title_block .title_details span {
+	.menu_section-menu .menu_block .title_block .title_details span {
 		display: none;
 	}
-	.menu_section_menu .menu_block button {
+	.menu_section-menu .menu_block button {
 		justify-content: center;
 	}
-	.menu_section_menu .menu_block .content_block {
+	.menu_section-menu .menu_block .content_block {
 		padding: 32px 24px;
 		gap: 32px;
 	}
-	.menu_section_menu .menu_block .dish_block {
+	.menu_section-menu .menu_block .dish_block {
 		gap: 16px;
 	}
-	.menu_section_menu .menu_block .dish_block .price p {
+	.menu_section-menu .menu_block .dish_block .price p {
 		font-size: 16px;
 	}
 
@@ -4369,7 +4371,7 @@ footer {
 
 
 	.hero_section-about .hero_content,
-	.about_section-about .about_content,
+	.story_section-about .about_content,
 	.care_section-about .care_content,
 	.team_section-about .team_content,
 	.cta_section-about .cta_content {
@@ -4392,20 +4394,20 @@ footer {
 		justify-self: auto;
 		padding: 40px 0 0;
 	}
-	.about_section-about,
+	.story_section-about,
 	.care_section-about,
 	.team_section-about,
 	.cta_section-about,
 	.care_section-about .care_content .cards_container {
 		padding: 0;
 	}
-	.about_section-about .date_block {
+	.story_section-about .date_block {
 		margin: 0 0 0 16px;
 	}
-	.about_section-about .date_block .item::before {
+	.story_section-about .date_block .item::before {
 		margin: -5px 0 0 -47px;
 	}
-	.about_section-about .date_block .item h3 {
+	.story_section-about .date_block .item h3 {
 		font-size: 22px;
 	}
 	.care_section-about .care_content .cards_container {
