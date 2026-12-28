@@ -2019,7 +2019,7 @@ header {
 	border-radius: 32px;
 }
 .contact_section-contact .navigation_container .map_box .map_section {
-	background-image: url(../assets/images/location_section-contact/map.svg);
+	background-image: url(../assets/images/contact_page/nav_section/map.svg);
 	height: 256px;
 	background-size: cover;
 	background-repeat: no-repeat;
