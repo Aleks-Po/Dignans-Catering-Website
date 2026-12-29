@@ -135,82 +135,223 @@
 		<div class="catering_form_section-order">
 			<div class="catering_form_content container">
 				<form action="" id="cateringForm">
-					<div class="order_block">
-						<div class="title">
-							<span>1</span>
-							<h3>Order type</h3>
-						</div>
-						<div class="content">
-							<div class="row_item order_type">
-								<div class="item">
-									<input type="radio" name="order_type" id="singleOrder" value="Single order">
-									<label for="singleOrder">
-										<img src="../assets/images/order_page/order_type_section/calendar_icon.svg" alt="">
-										<div class="details">
-											<p>Single order</p>
-											<span>One delivery on a chosen date</span>
-										</div>
-									</label>
+					<div class="catering_form_wrap">
+						<div class="catering_form_section order_block">
+							<div class="title">
+								<span>1</span>
+								<h3>Order type</h3>
+							</div>
+							<div class="content">
+								<div class="row_item order_type">
+									<div class="item">
+										<input type="radio" name="order_type" id="singleOrder" value="Single order">
+										<label for="singleOrder">
+											<img src="../assets/images/order_page/order_block/calendar_icon.svg" alt="">
+											<div class="details">
+												<p>Single order</p>
+												<span>One delivery on a chosen date</span>
+											</div>
+										</label>
+									</div>
+
+									<div class="item">
+										<input type="radio" name="order_type" id="repeatOrder" value="Repeat order">
+										<label for="repeatOrder">
+											<img src="../assets/images/order_page/order_block/repeat_icon.svg" alt="">
+											<div class="details">
+												<p>Repeat order</p>
+												<span>Regular delivery, change any time</span>
+											</div>
+										</label>
+									</div>
 								</div>
 
-								<div class="item">
-									<input type="radio" name="order_type" id="repeatOrder" value="Repeat order">
-									<label for="repeatOrder">
-										<img src="../assets/images/order_page/order_type_section/repeat_icon.svg" alt="">
-										<div class="details">
-											<p>Repeat order</p>
-											<span>Regular delivery, change any time</span>
-										</div>
-									</label>
+								<div class="row_item repeat_order_options">
+									<div class="item">
+										<label for="frequency">Frequency</label>
+										<select name="frequency" id="frequency">
+											<option value="weekkly">Every week</option>
+											<option value="fortnightly">Every two weeks</option>
+											<option value="monthly">Every month</option>
+										</select>
+									</div>
+									<div class="item">
+										<fieldset class="delivery_days">
+											<div class="title_wrap">
+												<legend>Delivery day(s)</legend>
+											</div>
+											
+											
+											<div class="days_buttons">
+												<div class="day">
+													<input type="checkbox" name="delivery_days" id="monday" value="Monday">
+													<label for="monday">Mon</label>
+												</div>
+												<div class="day">
+													<input type="checkbox" name="delivery_days" id="tuesday" value="Tuesday">
+													<label for="tuesday">Tue</label>
+												</div>
+												<div class="day">
+													<input type="checkbox" name="delivery_days" id="wednesday" value="Wednesday">
+													<label for="wednesday">Wed</label>
+												</div>
+												<div class="day">
+													<input type="checkbox" name="delivery_days" id="thursday" value="Thursday">
+													<label for="thursday">Thu</label>
+												</div>
+												<div class="day">
+													<input type="checkbox" name="delivery_days" id="friday" value="Friday">
+													<label for="friday">Fri</label>
+												</div>
+
+											</div>
+										</fieldset>
+									</div>
 								</div>
 							</div>
+						</div>
 
-							<div class="row_item repeat_order_options">
-								<div class="item">
-									<label for="frequency">Frequency</label>
-									<select name="frequency" id="frequency">
-										<option value="weekkly">Every week</option>
-										<option value="fortnightly">Every two weeks</option>
-										<option value="monthly">Every month</option>
-									</select>
+						<div class=" catering_form_section delivery_block">
+							<div class="title">
+								<span>2</span>
+								<h3>Delivery</h3>
+							</div>
+							<div class="content">
+								<div class="row_item">
+									<div class="item">
+										<label for="userStartDate">Start date</label>
+										<input type="date" name="User start date" id="userStartDate" required>
+									</div>
+									<div class="item">
+										<label for="userDeliveryTime">Delivery time</label>
+											<select name="userDeliveryTime" id="userDeliveryTime" required>
+												<option value="" disabled selected>Choose your time</option>
+												<option value="8.00-8.30">08:00 - 08:30</option>
+												<option value="12.00-12.30">12:00 - 12:30</option>
+												<option value="15.00-15.30">15:00 - 15:30</option>
+											</select>
+									</div>
 								</div>
-								<div class="item">
-									<fieldset class="delivery_days">
-										<div class="title_wrap">
-											<legend>Delivery day(s)</legend>
-										</div>
-										
-										
-										<div class="days_buttons">
-											<div class="day">
-												<input type="checkbox" name="delivery_days" id="monday" value="Monday">
-												<label for="monday">Mon</label>
-											</div>
-											<div class="day">
-												<input type="checkbox" name="delivery_days" id="tuesday" value="Tuesday">
-												<label for="tuesday">Tue</label>
-											</div>
-											<div class="day">
-												<input type="checkbox" name="delivery_days" id="wednesday" value="Wednesday">
-												<label for="wednesday">Wed</label>
-											</div>
-											<div class="day">
-												<input type="checkbox" name="delivery_days" id="thursday" value="Thursday">
-												<label for="thursday">Thu</label>
-											</div>
-											<div class="day">
-												<input type="checkbox" name="delivery_days" id="friday" value="Friday">
-												<label for="friday">Fri</label>
-											</div>
 
-										</div>
-									</fieldset>
+								<div class="row_item">
+									<div class="item">
+										<label for="userDeliveryAddress">Deliver to</label>
+										<input type="text" name="User dekivery address" id="userDeliveryAddress">
+									</div>
 								</div>
+
+								<div class="row_item">
+									<div class="item">
+										<label for="userContactName">Contact name</label>
+										<input type="text" name="User dekivery address" id="userContactName">
+									</div>
+									<div class="item">
+										<label for="userMobileNumber">Mobile</label>
+										<input type="tel" name="User mobile number" id="userMobileNumber">
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class=" catering_form_section menu_block">
+							<div class="title">
+								<span>3</span>
+								<h3>Choose your food</h3>
+							</div>
+
+							<div class="content">
+								<div class="food_categories">
+									<button type="button" class="active">Breakfast</button>
+									<button type="button">Office Lunch</button>
+									<button type="button">Hot Buffet</button>
+									<button type="button">Canapés</button>
+									<button type="button">Extras & Drinks</button>
+								</div>
+
+								<div class="food_menu active">
+									<div class="food_item">
+										<div class="food_details">
+											<h4>Continental Basket</h4>
+											<p>Mini croissants, pain au chocolat, Danish pastries, fruit & yoghurt pots &middot; £5.50 pp</p>
+										</div>
+
+										<div class="quantity_control">
+											<button type="button" aria-label="Decrease quantity"><img src="../assets/images/order_page/menu_block/decrease_icon.svg" alt=""></button>
+
+											<input type="number" name="continental_basket" value="0" min="0">
+
+											<button type="button" class="increase_btn" aria-label="Increase quantity"><img src="../assets/images/order_page/menu_block/increase_icon.svg" alt=""></button>
+										</div>
+									</div>
+
+									<div class="food_item">
+										<div class="food_details">
+											<h4>Continental Basket</h4>
+											<p>Mini croissants, pain au chocolat, Danish pastries, fruit & yoghurt pots &middot; £5.50 pp</p>
+										</div>
+
+										<div class="quantity_control">
+											<button type="button" aria-label="Decrease quantity"><img src="../assets/images/order_page/menu_block/decrease_icon.svg" alt=""></button>
+
+											<input type="number" name="continental_basket" value="0" min="0">
+
+											<button type="button" class="increase_btn" aria-label="Increase quantity"><img src="../assets/images/order_page/menu_block/increase_icon.svg" alt=""></button>
+										</div>
+									</div>
+
+									<div class="food_item">
+										<div class="food_details">
+											<h4>Continental Basket</h4>
+											<p>Mini croissants, pain au chocolat, Danish pastries, fruit & yoghurt pots &middot; £5.50 pp</p>
+										</div>
+
+										<div class="quantity_control">
+											<button type="button" aria-label="Decrease quantity"><img src="../assets/images/order_page/menu_block/decrease_icon.svg" alt=""></button>
+
+											<input type="number" name="continental_basket" value="0" min="0">
+
+											<button type="button" class="increase_btn" aria-label="Increase quantity"><img src="../assets/images/order_page/menu_block/increase_icon.svg" alt=""></button>
+										</div>
+									</div>
+
+									<div class="food_item">
+										<div class="food_details">
+											<h4>Continental Basket</h4>
+											<p>Mini croissants, pain au chocolat, Danish pastries, fruit & yoghurt pots &middot; £5.50 pp</p>
+										</div>
+
+										<div class="quantity_control">
+											<button type="button" aria-label="Decrease quantity"><img src="../assets/images/order_page/menu_block/decrease_icon.svg" alt=""></button>
+
+											<input type="number" name="continental_basket" value="0" min="0">
+
+											<button type="button" class="increase_btn" aria-label="Increase quantity"><img src="../assets/images/order_page/menu_block/increase_icon.svg" alt=""></button>
+										</div>
+									</div>
+
+									<div class="food_item">
+										<div class="food_details">
+											<h4>Continental Basket</h4>
+											<p>Mini croissants, pain au chocolat, Danish pastries, fruit & yoghurt pots &middot; £5.50 pp</p>
+										</div>
+
+										<div class="quantity_control">
+											<button type="button" aria-label="Decrease quantity"><img src="../assets/images/order_page/menu_block/decrease_icon.svg" alt=""></button>
+
+											<input type="number" name="continental_basket" value="0" min="0">
+
+											<button type="button" class="increase_btn" aria-label="Increase quantity"><img src="../assets/images/order_page/menu_block/increase_icon.svg" alt=""></button>
+										</div>
+									</div>
+									
+								</div>
+
 							</div>
 						</div>
 					</div>
 					
-
+					
+					
 
 				</form>
 			</div>	

@@ -1938,11 +1938,11 @@ header {
 	border-radius: 12px;
 	font-size: 14px;
 	font-family: "DMSans";
-}
-.contact_section-contact .form_box .item_wrap input[type="date"] {
-	text-transform: uppercase;
-	font-family: "DMSans";
 	cursor: pointer;
+}
+.contact_section-contact .form_box .item_wrap input[type="date"],
+.catering_form_section-order form .delivery_block .row_item .item input[type="date"] {
+	text-transform: uppercase;
 }
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-text,
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-day-field,
@@ -2602,24 +2602,24 @@ header {
 .catering_form_section-order .catering_form_content {
 	padding: 64px 0;
 }
-.catering_form_section-order form .order_block {
+.catering_form_section-order form .catering_form_section {
 	padding: 32px;
 	background: var(--additionalColour);
 	border: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
 	border-radius: 24px;
 }
-.catering_form_section-order form .order_block,
-.catering_form_section-order form .order_block .content {
+.catering_form_section-order form .catering_form_section,
+.catering_form_section-order form .catering_form_section .content {
 	display: flex;
 	flex-direction: column;
 	gap: 24px;
 }
-.catering_form_section-order form .order_block .title {
+.catering_form_section-order form .catering_form_section .title {
 	display: flex;
 	gap: 12px;
 	align-items: center;
 }
-.catering_form_section-order form .order_block .title span {
+.catering_form_section-order form .catering_form_section .title span {
 	background: var(--primaryColour);
 	border-radius: 50%;
 	width: 32px;
@@ -2632,7 +2632,7 @@ header {
 	font-weight: 600;
 	font-family: "DMSans";
 }
-.catering_form_section-order form .order_block .title h3 {
+.catering_form_section-order form .catering_form_section .title h3 {
 	font-family: "Fraunces";
 	margin: 0;
 	font-size: 24px;
@@ -2643,8 +2643,8 @@ header {
 	display: flex;
 	gap: 16px;
 }
-.catering_form_section-order form .order_block .row_item .item {
-	flex: 1;
+.catering_form_section-order form .catering_form_section .row_item .item {
+	width: 100%;
 }
 .catering_form_section-order form .order_block .order_type input {
 	position: absolute;
@@ -2677,18 +2677,19 @@ header {
 .catering_form_section-order form .order_block .repeat_order_options.active {
 
 }
-.catering_form_section-order form .order_block .repeat_order_options {
+.catering_form_section-order form .catering_form_section .row_item {
 	display: flex;
 	gap: 20px;
 }
-.catering_form_section-order form .order_block .repeat_order_options .item,
+.catering_form_section-order form .catering_form_section .item,
 .catering_form_section-order form .order_block .repeat_order_options .delivery_days {
 	display: flex;
 	gap: 8px;
 	flex-direction: column;
 }
-.catering_form_section-order form .order_block .repeat_order_options label,
-.catering_form_section-order form .order_block .repeat_order_options .delivery_days legend {
+.catering_form_section-order form .catering_form_section .repeat_order_options label,
+.catering_form_section-order form .catering_form_section .repeat_order_options .delivery_days legend,
+.catering_form_section-order form .catering_form_section .row_item .item label  {
 	font-family: "DMSans";
 	color: var(--primaryColour);
 	font-size: 15px;
@@ -2702,7 +2703,7 @@ header {
 	color: var(--primaryColour);
 	font-size: 14px;
 	font-family: "DMSans";
-	font-weight: 500;
+	font-weight: 400;
 }
 
 .catering_form_section-order form .order_block .repeat_order_options .delivery_days {
@@ -2737,8 +2738,242 @@ header {
 	justify-content: center;
 	width: 44px;
 	height: 44px;
-
 }
+.catering_form_section-order form .delivery_block input,
+.catering_form_section-order form .delivery_block select {
+	font-family: "DMSans";
+	cursor: pointer;
+	outline-style: none;
+	padding: 12px 16px;
+	color: var(--primaryColour);
+	background: color-mix(in srgb, var(--secondaryColour) 50%, transparent);
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 15%, transparent);
+	border-radius: 12px;
+	font-size: 14px;
+}
+.catering_form_section-order form .delivery_block input[type="date"]::-webkit-datetime-edit-text,
+.catering_form_section-order form .delivery_block input[type="date"]::-webkit-datetime-edit-day-field,
+.catering_form_section-order form .delivery_block input[type="date"]::-webkit-datetime-edit-month-field,
+.catering_form_section-order form .delivery_block input[type="date"]::-webkit-datetime-edit-year-field,
+.catering_form_section-order form .delivery_block select:invalid,
+.catering_form_section-order form .delivery_block select option[value=""] {
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 40%, transparent);
+}
+.catering_form_section-order form .delivery_block input[type="date"]:valid::-webkit-datetime-edit-text,
+.catering_form_section-order form .delivery_block input[type="date"]:valid::-webkit-datetime-edit-day-field,
+.catering_form_section-order form .delivery_block input[type="date"]:valid::-webkit-datetime-edit-month-field,
+.catering_form_section-order form .delivery_block input[type="date"]:valid::-webkit-datetime-edit-year-field,
+.catering_form_section-order form .delivery_block select,
+.catering_form_section-order form .delivery_block select option {
+	color: var(--primaryColour);
+}
+.catering_form_section-order form .delivery_block input[type="date"]::-webkit-calendar-picker-indicator {
+	background-image: url(../assets/images/order_page/delivery_block/calendar_icon_INACTIVE.svg);
+	background-repeat: no-repeat;
+	background-size: contain;
+	height: 16px;
+	color: transparent;
+}
+.catering_form_section-order form .delivery_block input[type="date"]:valid::-webkit-calendar-picker-indicator{
+	background-image: url(../assets/images/order_page/delivery_block/calendar_icon_ACTIVE.svg);
+}
+.catering_form_section-order form .menu_block .food_categories {
+	display: flex;
+	gap: 8px;
+}
+.catering_form_section-order form .menu_block .food_categories button {
+	padding: 8px 16px;
+	background: transparent;
+	border-radius: 99px;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 20%, transparent);
+	font-family: "DMSans";
+	cursor: pointer;
+	font-size: 14px;
+	color: var(--primaryColour);
+}
+.catering_form_section-order form .menu_block .food_categories button.active,
+.catering_form_section-order form .menu_block .food_categories button:active,
+.catering_form_section-order form .menu_block .food_categories button:focus,
+.catering_form_section-order form .menu_block .food_categories button:hover {
+	background: var(--primaryColour);
+	color: var(--secondaryColour);
+}
+.catering_form_section-order form .menu_block .food_item {
+	padding: 16px 0;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+}
+.catering_form_section-order form .menu_block .food_item:not(:last-child) {
+	border-bottom: 1px solid color-mix(in srgb, var(--primaryColour) 10%, transparent);
+}
+.catering_form_section-order form .menu_block .food_details,
+.catering_form_section-order form .menu_block .food_item .quantity_control input {
+	font-family: "DMSans";
+}
+.catering_form_section-order form .menu_block .food_details h4 {
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--primaryColour);
+	margin: 0 0 2px 0;
+}
+.catering_form_section-order form .menu_block .food_details p {
+	margin: 0;
+	line-height: 1.5;
+	color: color-mix(in srgb, var(--brighterGeneralFontColour) 55%, transparent);
+	font-size: 14px;
+}
+.catering_form_section-order form .menu_block .food_item .quantity_control {
+	width: fit-content;
+	padding: 4px;
+	background: var(--secondaryColour);
+	border-radius: 99px;
+	display: flex;
+	gap: 4px;
+	align-items: center;
+	border: 1px solid color-mix(in srgb, var(--primaryColour) 5%, transparent);
+}
+.catering_form_section-order form .menu_block .food_item .quantity_control button {
+	border-radius: 50%;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	outline-style: none;
+	border: none;
+	background: var(--additionalColour);
+	cursor: pointer;
+}
+.catering_form_section-order form .menu_block .food_item .quantity_control button.increase_btn {
+	background: var(--primaryColour);
+}
+.catering_form_section-order form .menu_block .food_item .quantity_control input {
+	outline-style: none;
+	border: none;
+	background: transparent;
+	color: var(--primaryColour);
+	margin: 0;
+	width: 3ch;
+	min-width: 1ch;
+	text-align: center;
+	padding: 0;
+	font-size: 16px;
+	font-weight: 600;
+}
+.catering_form_section-order form .menu_block .food_item .quantity_control input::-webkit-inner-spin-button,
+.catering_form_section-order form .menu_block .food_item .quantity_control input::-webkit-outer-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
