@@ -1950,7 +1950,8 @@ header {
 .contact_section-contact .form_box .item_wrap input[type="date"]::-webkit-datetime-edit-year-field,
 .contact_section-contact .form_box .item_wrap select:invalid,
 .contact_section-contact .form_box .item_wrap select option[value=""],
-.contact_section-contact .form_box .item_wrap textarea::placeholder {
+.contact_section-contact .form_box .item_wrap textarea::placeholder,
+.catering_form_section-order form .notes_block textarea::placeholder {
 	color: color-mix(in srgb, var(--brighterGeneralFontColour) 40%, transparent);
 }
 .contact_section-contact .form_box .item_wrap input[type="date"]:valid::-webkit-datetime-edit-text,
@@ -2596,6 +2597,16 @@ header {
 	background: var(--primaryColour);
 	color: var(--secondaryColour);
 }
+.catering_form_section-order form .order_block .row_item.repeat_order_options,
+.catering_form_section-order form .menu_block .food_menu {
+	display: none;
+}
+.catering_form_section-order form .order_block .row_item.repeat_order_options.active {
+	display: flex;
+}
+.catering_form_section-order form .menu_block .food_menu.active {
+	display: block;
+}
 .hero_section-order .hero_content {
 	padding: 64px 0 0;
 }
@@ -2639,10 +2650,6 @@ header {
 	color: var(--primaryColour);
 	font-weight: 600;
 }
-.catering_form_section-order form .order_block .row_item {
-	display: flex;
-	gap: 16px;
-}
 .catering_form_section-order form .catering_form_section .row_item .item {
 	width: 100%;
 }
@@ -2674,9 +2681,6 @@ header {
 	font-family: "DMSans";
 	color: color-mix(in srgb, var(--brighterGeneralFontColour) 55%, transparent);
 }
-.catering_form_section-order form .order_block .repeat_order_options.active {
-
-}
 .catering_form_section-order form .catering_form_section .row_item {
 	display: flex;
 	gap: 20px;
@@ -2687,7 +2691,7 @@ header {
 	gap: 8px;
 	flex-direction: column;
 }
-.catering_form_section-order form .catering_form_section .repeat_order_options label,
+
 .catering_form_section-order form .catering_form_section .repeat_order_options .delivery_days legend,
 .catering_form_section-order form .catering_form_section .row_item .item label  {
 	font-family: "DMSans";
@@ -2705,7 +2709,6 @@ header {
 	font-family: "DMSans";
 	font-weight: 400;
 }
-
 .catering_form_section-order form .order_block .repeat_order_options .delivery_days {
 	border-style: none;
 	border-width: 0px;
@@ -2740,7 +2743,8 @@ header {
 	height: 44px;
 }
 .catering_form_section-order form .delivery_block input,
-.catering_form_section-order form .delivery_block select {
+.catering_form_section-order form .delivery_block select,
+.catering_form_section-order form .notes_block textarea {
 	font-family: "DMSans";
 	cursor: pointer;
 	outline-style: none;
@@ -2866,6 +2870,10 @@ header {
 .catering_form_section-order form .menu_block .food_item .quantity_control input::-webkit-outer-spin-button {
 	-webkit-appearance: none;
 	margin: 0;
+}
+.catering_form_section-order form .notes_block textarea {
+	min-height: 120px;
+	resize: vertical;
 }
 
 
